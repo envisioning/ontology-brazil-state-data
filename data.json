@@ -6779,6 +6779,15 @@
     "tech:digital-twin-governance-platforms-9cc006c8-3c3d-4fc1-9a1c-e42ec412c322": {
       "level": 7,
       "explainer": "digital-twin-governance-platforms",
+      "explainer_text": {
+        "headline": "A policy is tried on a virtual replica of government systems before it reaches the real ones.",
+        "caption": "Decision-makers can explore ripple effects across linked systems before committing resources."
+      },
+      "description": [
+        "Digital twin governance platforms create comprehensive virtual replicas of governmental systems and urban infrastructure by integrating real-time data from IoT sensors and administrative datasets. Machine learning synchronizes these digital representations with real-world conditions, while scenario modeling engines simulate the cascading effects of policy interventions across interconnected systems. These platforms utilize agent-based modeling, computational fluid dynamics, and econometric models to provide a holistic simulation environment for testing policy decisions against realistic constraints.",
+        "The core challenge addressed is the inherent complexity and unpredictability of policy implementation. Traditional methods often overlook unintended consequences arising from intricate interdependencies within urban and national systems. These platforms enable decision-makers to explore ripple effects before committing resources, testing policy variations against different economic, demographic, or climate scenarios. This is crucial for long-term infrastructure investments and facilitates evidence-based stakeholder engagement by visualizing policy impacts.",
+        "Early implementations are emerging in national governments and metropolitan regions for economic policy coordination and infrastructure planning. Pilot programs in smart city contexts and research initiatives have demonstrated feasibility. The platforms show promise for climate adaptation planning and are evolving towards simulating social equity and environmental justice outcomes, positioning them as essential tools for proactive, evidence-informed governance."
+      ],
       "history": [
         {
           "level": 3,
@@ -6825,6 +6834,15 @@
     "tech:interoperable-public-data-spaces-cd39c472-b3e0-4e10-b73a-1a2a078caa18": {
       "level": 8,
       "explainer": "interoperable-public-data-spaces",
+      "explainer_text": {
+        "headline": "The question travels to the data, and the records stay with the agency that holds them.",
+        "caption": "Institutions can analyse data together across borders while each keeps control of its own."
+      },
+      "description": [
+        "Interoperable Public Data Spaces address the fragmentation of public data across government agencies and borders, which hinders effective policy-making and service delivery. These systems utilize federated architectures, allowing data to remain distributed while being discoverable and accessible under defined conditions. Standardized metadata, common data models, and secure access protocols enable cross-institutional data querying and analysis without physical transfers. Privacy-preserving computation and granular access controls protect sensitive information.",
+        "This approach balances the need for data-driven decision-making with citizen privacy and institutional autonomy. Participants maintain data sovereignty while contributing to collective intelligence, crucial for high-sensitivity domains like healthcare and urban planning. Early implementations in European jurisdictions for health, agriculture, and procurement demonstrate the model's potential and complexity, highlighting the need for technical interoperability alongside legal harmonization and organizational change.",
+        "As governments face complex, cross-boundary policy challenges, the demand for secure, privacy-preserving data collaboration grows. Interoperable data spaces are becoming standard infrastructure for public administration, requiring governance models that balance transparency, security, innovation, and accountability to serve the public interest."
+      ],
       "history": [
         {
           "level": 2,
@@ -6900,170 +6918,88 @@
         }
       ]
     },
-    "tech:end-to-end-verifiable-voting-e2e-v-protocols-ff46713f-14bf-48c7-a0b7-1fbfbef2f387": {
-      "level": 7,
-      "explainer": "end-to-end-verifiable-voting-e2e-v-protocols",
+    "tech:pix-instant-payment-system-4564e666-1199-4ea1-9de4-e637cf1bb48b": {
+      "level": 9,
+      "explainer": "pix-instant-payment-system",
       "explainer_text": {
-        "headline": "Voters can check that their encrypted ballot is on a public board without proving to anyone how they voted.",
-        "caption": "In a mixnet design, ballots are shuffled before the count, and zero-knowledge proofs let anyone verify the tally while votes stay secret."
+        "headline": "Cash passes hand to hand, but Pix moves money between accounts in seconds, at any hour.",
+        "caption": "The payer needs only a phone number, a tax ID or a QR code, so Pix competes with cash even for small purchases."
       },
       "description": [
-        "End-to-end verifiable (E2E-V) voting protocols employ advanced cryptography to address the inherent tension between ballot secrecy and election integrity. Unlike traditional systems, E2E-V allows voters to mathematically confirm their vote was recorded correctly, while enabling anyone to verify the final tally. These systems typically use mixnets or homomorphic encryption, generating zero-knowledge proofs to ensure privacy and verifiability. Voters receive a receipt to check their encrypted ballot on a public bulletin board, with cryptographic guarantees preventing proof of their vote to a third party.",
-        "The urgency for E2E-V stems from persistent concerns about electronic voting vulnerabilities and the auditability of paper systems. E2E-V shifts the trust model from institutions to mathematical proof, crucial in contexts with contested legitimacy or eroded public confidence. It empowers observers, civil society, and parties to independently verify outcomes using public cryptographic evidence, potentially reducing post-election disputes.",
-        "Several democracies have piloted or deployed E2E-V in binding elections. Ongoing research focuses on improving usability for non-technical voters, accessibility, and integration with existing infrastructure. While cryptographic security is established, voter understanding and trust are key to adoption. Efforts are underway to create intuitive interfaces and educational frameworks. As election security concerns grow, E2E-V offers a path toward more secure, transparent, and verifiable electoral systems."
+        "Pix is an instant payment system that Brazil's central bank built and runs. It launched in November 2020. Money moves between accounts in seconds at any hour, and the payer needs only a phone number, a tax ID or a QR code.",
+        "By October 2026 it had 154 million individual users, equal to 89 percent of the adult population, and 14 million active businesses. It handled almost 80 billion transactions in 2025, and 330.5 million on a single day, 4 December 2026. The amounts are small: the median payment to a business in 2025 was R$25, which is why Pix competes with cash.",
+        "Its use has shifted. In the first year, 85 percent of transactions were between people. In October 2026, 45 percent went from people to businesses. The central bank keeps adding functions, among them recurring payments (Pix Automático) and contactless payment. As the system grows, so does the work of blocking fraud, and the bank's 2026 report gives much of its space to rules for suspect accounts and refunds."
       ],
       "history": [
         {
           "level": 1,
-          "reached_on": "1981-02",
-          "event": "Chaum publishes the mix (layered public-key encryption and shuffling) and notes it enables elections that any party can verify.",
-          "confidence": "high",
+          "reached_on": "2016-11-08",
+          "event": "BIS CPMI report 'Fast payments' describes the principle of retail payments available to the payee at once and around the clock.",
+          "confidence": "low",
           "source": {
-            "url": "https://people.csail.mit.edu/rivest/voting/papers/Chaum-UntraceableElectronicMailReturnAddressesAndDigitalPseudonyms.txt",
-            "title": "Untraceable Electronic Mail, Return Addresses, and Digital Pseudonyms"
+            "url": "https://www.bis.org/cpmi/publ/d154.pdf",
+            "title": "Fast payments - Enhancing the speed and availability of retail payments"
           }
         },
         {
-          "level": 4,
-          "reached_on": "2006-11-02",
-          "event": "The Punchscan E2E voting system source code is released as version 1.0 under a BSD license, a working implementation of the system.",
-          "confidence": "low",
+          "level": 2,
+          "reached_on": "2018-12-21",
+          "event": "The central bank publishes Communiqué 32.927 with the fundamental requirements for a Brazilian instant payment system. It ends the six-month working group of May 2018.",
+          "confidence": "high",
           "source": {
-            "url": "https://en.wikipedia.org/wiki/Punchscan",
-            "title": "Punchscan"
+            "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2025-07/documentos-do-bc-mostram-que-bases-do-pix-foram-lancadas-em-2018",
+            "title": "Documentos do BC mostram que bases do Pix foram lançadas em 2018"
           }
         },
         {
           "level": 5,
-          "reached_on": "2007-07-16",
-          "event": "At VoComp 2007, voters cast ballots in a mock election on each E2E system, including Punchscan and Pret a Voter, judged by third parties.",
+          "reached_on": "2020-03",
+          "event": "Institutions that will take part in Pix start testing the central bank's address directory (DICT) and the connectivity to the settlement platform (SPI). The tests are voluntary and run in the central bank's test environment.",
           "confidence": "medium",
           "source": {
-            "url": "https://electionline.org/electionline-weekly/2007/07-26",
-            "title": "electionline Weekly, 2007-07-26"
+            "url": "https://www.portalcontnews.com.br/bc-testa-infraestrutura-tecnologica-do-pix/",
+            "title": "BC testa infraestrutura tecnológica do PIX"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2020-04",
+          "event": "The central bank starts voluntary tests of Pix's central settlement system. Participants run settlement flows and failure scenarios on simulated data.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://thepaypers.com/fintech/news/central-bank-of-brazil-starts-testing-settlement-infrastructure-for-instant-payments",
+            "title": "Central Bank of Brazil starts testing settlement infrastructure for instant payments"
           }
         },
         {
           "level": 7,
-          "reached_on": "2023-03",
-          "event": "The Swiss Federal Council licenses cantons to resume e-voting trials; the Swiss Post system offers complete verifiability with verification codes and mathematical proofs, and federal law admits only completely verifiable systems.",
-          "confidence": "low",
-          "source": {
-            "url": "https://admin.ch/gov/en/start/documentation/media-releases.msg-id-93455.html",
-            "title": "Federal Council approves resumption of online voting trials"
-          }
-        }
-      ]
-    },
-    "tech:ai-bias-auditing-frameworks-2fe7bbb8-2891-424d-9a87-2ae0eafcd5dc": {
-      "level": 5,
-      "explainer": "ai-bias-auditing-frameworks",
-      "explainer_text": {
-        "headline": "A bias audit tests what a model decides and compares the outcomes group by group.",
-        "caption": "A government agency can see where a decision boundary disadvantages a protected group, then judge it in context."
-      },
-      "description": [
-        "AI Bias Auditing Frameworks offer standardized methodologies and software tools to systematically inspect algorithmic decision-making systems for discriminatory patterns. These frameworks combine statistical testing, fairness metrics, and documentation protocols to evaluate AI systems for disparate outcomes across demographic groups. The technical approach involves analyzing training data, testing model outputs, and examining decision boundaries to identify potential disadvantages for protected groups. Frameworks often incorporate multiple definitions of fairness to suit different contexts.",
-        "The deployment of these auditing frameworks is driven by the risk of AI systems perpetuating or amplifying existing inequalities in public service delivery. Without oversight, AI systems can automate injustice at scale, affecting fundamental rights and access to essential services. These frameworks enable government agencies to fulfill anti-discrimination obligations, maintain public trust, and establish accountability mechanisms. They shift bias detection from an abstract principle to operational practice.",
-        "Several jurisdictions are mandating or piloting bias audits for government AI systems, particularly in high-stakes domains. Initial deployments highlight the value and complexity of these audits, often requiring contextual judgment beyond technical analysis. The field is evolving towards more comprehensive approaches integrating technical auditing with stakeholder engagement and ongoing monitoring. As regulatory frameworks mature, AI Bias Auditing Frameworks are becoming standard components of public sector technology governance."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1996-07",
-          "event": "Friedman and Nissenbaum defined bias in computer systems and set out a taxonomy of preexisting, technical and emergent bias, from 17 systems.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://acawiki.org/Bias_in_Computer_Systems",
-            "title": "Bias in Computer Systems"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "2011-04-20",
-          "event": "Dwork, Hardt, Pitassi, Reingold and Zemel posted 'Fairness Through Awareness', a framework to prevent group-based discrimination in classification.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://arxiv.org/abs/1104.3913",
-            "title": "Fairness Through Awareness"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "2013-01-29",
-          "event": "Latanya Sweeney published a statistical audit of Google ad delivery across 2,184 names, finding race-linked differences.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://arxiv.org/abs/1301.6822",
-            "title": "Discrimination in Online Ad Delivery"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2015-10-08",
-          "event": "Tramèr et al. posted FairTest, a tool to check data-driven applications for unfair treatment, and applied it to four applications.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://arxiv.org/abs/1510.02377",
-            "title": "FairTest: Discovering Unwarranted Associations in Data-Driven Applications"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2016-05-23",
-          "event": "ProPublica audited the COMPAS risk score used in Broward County, Florida courts, using data on 7,000+ defendants, and found racial disparities in error rates.",
+          "reached_on": "2020-11-03",
+          "event": "Pix goes live in restricted operation. Only 1 to 5 percent of bank customers can send, at set hours. 1,570 transactions run on day one.",
           "confidence": "high",
           "source": {
-            "url": "https://www.propublica.org/article/machine-bias-risk-assessments-in-criminal-sentencing",
-            "title": "Machine Bias"
-          }
-        }
-      ]
-    },
-    "tech:data-trusts-for-public-good-5b6d67a5-056a-4aa5-b120-196743502849": {
-      "level": 5,
-      "explainer": "data-trusts-for-public-good",
-      "explainer_text": {
-        "headline": "A trustee with a legal duty to people decides who may use their pooled data.",
-        "caption": "Requests are judged on public benefit, privacy and beneficiary interests, and contracts set what analysis is permitted."
-      },
-      "description": [
-        "Data trusts are institutional frameworks designed to harness personal data for societal benefit while protecting individual privacy. They address the power imbalance where individuals have limited control over their data by acting as an intermediary. A trustee organization holds legal obligations to act in the best interests of data subjects, similar to financial trusts.",
-        "The operational model involves individuals granting the trust authority over specific data rights. The trust establishes governance structures, often with community representation, to define acceptable data uses. Requests for data access from researchers or agencies are evaluated against criteria for public benefit, privacy, and beneficiary interests. This process combines technical safeguards like anonymization and secure access with legal contracts specifying permitted analyses and prohibiting misuse. By aggregating data, trusts gain collective bargaining power for higher privacy standards and guaranteed public benefits.",
-        "Early implementations are emerging in healthcare and urban planning, demonstrating the ability to balance research needs with community control over information. These pilots align with movements toward participatory governance and data sovereignty. As regulatory frameworks evolve, data trusts are poised to become essential infrastructure for democratic participation in the data economy."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "2016-06-03",
-          "event": "Neil Lawrence proposed data trusts, mutual organisations managing data on members' behalf, in a Guardian op-ed.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://inverseprobability.com/2016/06/03/data-trusts",
-            "title": "Data Trusts (Guardian op-ed, republished)"
+            "url": "https://agenciabrasil.ebc.com.br/en/economia/noticia/2025-11/pix-brazils-most-important-instant-mobile-payment-method",
+            "title": "Pix: Brazil's most important instant mobile payment method"
           }
         },
         {
-          "level": 5,
-          "reached_on": "2018-12",
-          "event": "ODI ran three data trust pilots (wildlife trade, food waste, Greenwich/GLA public services) with UK government funding, Dec 2018 to Mar 2019. They tested trust designs with real data holders but created no legal trust.",
+          "level": 8,
+          "reached_on": "2020-11-16",
+          "event": "Official full launch of Pix, 24 hours a day, open to every customer who registers a Pix key.",
+          "confidence": "high",
+          "source": {
+            "url": "https://agenciabrasil.ebc.com.br/en/economia/noticia/2025-11/pix-brazils-most-important-instant-mobile-payment-method",
+            "title": "Pix: Brazil's most important instant mobile payment method"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2021-03",
+          "event": "By March 2021 most payment transfers in Brazil are Pix. It handled 478.6 million operations in April 2021, ahead of boleto, TED and DOC. By January 2022 it had 774 participants.",
           "confidence": "medium",
           "source": {
-            "url": "https://theodi.org/article/huge-appetite-for-data-trusts-according-to-new-odi-research/",
-            "title": "Huge appetite for data trusts, according to new ODI research"
+            "url": "https://www.agazeta.com.br/economia/pix-ja-e-a-transacao-mais-popular-do-pais-e-ultrapassa-r-1-tri-diz-bc-0521",
+            "title": "Pix já é a transação mais popular do país e ultrapassa R$ 1 tri, diz BC"
           }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2021,
-          "statement": "Technology companies have proven to be poor stewards of our personal data.",
-          "verdict": "miss",
-          "about": {
-            "title": "Data trusts",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2021-005"
         }
       ]
     },
@@ -7122,155 +7058,78 @@
         }
       ]
     },
-    "tech:telemedicine-for-remote-and-riverine-communities-9d6b3ab5-cc10-4afa-9cc8-5148e3753e8e": {
+    "tech:central-bank-digital-currencies-cbdcs-5018d3e2-57f2-40f1-bd2b-41b3b5c0218c": {
       "level": 7,
-      "explainer": "telemedicine-for-remote-and-riverine-communities",
+      "explainer": "central-bank-digital-currencies-cbdcs",
       "explainer_text": {
-        "headline": "A satellite link brings a city specialist to the river health post, so the consultation travels instead of the patient.",
-        "caption": "This cuts long journeys for essential consultations, but the post needs reliable internet and power, and solar panels are being added to help with power."
+        "headline": "Money issued by a central bank can carry a condition that decides when a payment goes through.",
+        "caption": "Payments can be automated and tracked, which also gives the issuer new control over how money moves."
       },
       "description": [
-        "Telehealth networks are extending specialist medical care to remote Amazonian riverine communities and Brazil's rural interior, where patients often face days of travel to reach a hospital. These systems connect isolated health posts with urban specialists, primarily utilizing satellite internet for communication. This approach significantly reduces the burden of long-distance travel for essential medical consultations.",
-        "As of late 2026, state-level telehealth networks continue to operate, serving these remote areas. While a pilot program, UBS+Digital, initiated in 2023, is now presented as a precursor to AgSUS's Núcleo de Saúde Digital, indicating a strategic shift rather than a directly ongoing program. The primary infrastructure challenges identified in May 2026 were reliable internet connectivity and consistent power supply. Solar-powered health posts are being implemented to address these limitations, enhancing the sustainability of remote healthcare delivery.",
-        "The documented experience from the pandemic highlights the contributions of telehealth in riverside communities of Amazonas, underscoring its value in maintaining access to care during crises. Further research in Guyana's hinterland regions also points to the role of telemedicine in improving access and managing referral burdens in similarly underserved areas."
+        "Central Bank Digital Currencies (CBDCs) are sovereign digital tokens issued and controlled by central banks, distinct from private cryptocurrencies. They operate on centralized or distributed ledger technologies, enabling precise transaction tracking and programmable features. A common model involves a two-tier system where central banks issue currency to commercial banks, who then distribute it to end-users, though direct central bank accounts are also explored. These programmable features allow for conditional payments, automated tax collection, and real-time monetary policy transmission.",
+        "The development of CBDCs addresses declining cash usage, the rise of private digital payments, and concerns over financial sovereignty. For governments, they offer enhanced monetary policy effectiveness through direct stimulus, potential negative interest rates, and granular control over money velocity. CBDCs also provide central banks with real-time economic insights, aiding in inflation monitoring and risk assessment. Geopolitically, they can reduce reliance on dollar-based systems, facilitate alternative cross-border settlements, and enable precise enforcement of sanctions or capital controls.",
+        "Several governments have moved beyond research, with some running large-scale pilots. The Bahamas launched the Sand Dollar, and the Eastern Caribbean Currency Union deployed DCash. These implementations showcase diverse applications, including offline payments, instant remittances, and programmable welfare distribution. As technological capabilities mature and geopolitical dynamics evolve, CBDCs are poised to become critical infrastructure, potentially fragmenting the global financial system and offering new tools for economic statecraft."
       ],
       "history": [
         {
-          "level": 3,
-          "reached_on": "1905-03-22",
-          "event": "Einthoven transmitted ECGs of hospital patients over a 1.5 km telephone wire to his laboratory galvanometer (first telecardiogram), showing remote diagnostic data transfer works.",
+          "level": 1,
+          "reached_on": "1985-10",
+          "event": "David Chaum describes in Communications of the ACM a payment system in which a bank issues digitally signed numeric notes (blind signatures) that individuals spend as electronic cash: the principle of bank-issued digital money.",
+          "confidence": "low",
+          "source": {
+            "url": "https://nakamotoinstitute.org/library/security-without-identification/",
+            "title": "Security Without Identification: Card Computers to Make Big Brother Obsolete"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "1987",
+          "event": "James Tobin proposes that central banks offer the public currency on deposit (deposited currency accounts), transferable by order, an application of central bank money for the public.",
           "confidence": "medium",
           "source": {
-            "url": "https://spectrum.ieee.org/the-institute/ieee-history/forget-electrodes-the-first-ekg-machine-used-buckets-of-saline-solution-and-telephone-wire",
-            "title": "Forget Electrodes, the First EKG Machine Used Buckets of Saline Solution and Telephone Wire"
+            "url": "https://www.bis.org/publ/qtrpdf/r_qt1709f.htm",
+            "title": "BIS Quarterly Review, September 2017: Central bank digital currencies (Box on deposited currency accounts)"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "2015-05-26",
+          "event": "Danezis and Meiklejohn publish RSCoin, a central-bank-controlled cryptocurrency framework, with experimental evaluation of the key function.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://arxiv.org/abs/1505.06895",
+            "title": "Centrally Banked Cryptocurrencies"
           }
         },
         {
           "level": 4,
-          "reached_on": "1963",
-          "event": "Nebraska Psychiatric Institute developed and tested two-way closed-circuit television for medical purposes with grant support, a lab and campus system before the Norfolk link.",
-          "confidence": "low",
+          "reached_on": "2017-03-09",
+          "event": "MAS concludes Project Ubin Phase 1: a proof-of-concept of inter-bank payments with a tokenised Singapore dollar on a private Ethereum ledger, built with R3, a bank consortium and BCS Information Systems.",
+          "confidence": "medium",
           "source": {
-            "url": "https://www.unmc.edu/newsroom/wp-json/wp/v2/posts/51763",
-            "title": "UNMC a pioneer in telemedicine (UNMC Newsroom)"
+            "url": "https://www.mas.gov.sg/schemes-and-initiatives/project-ubin",
+            "title": "Project Ubin"
           }
         },
         {
           "level": 5,
-          "reached_on": "1964-12-02",
-          "event": "Two-way closed-circuit television link between Nebraska Psychiatric Institute (Omaha) and Norfolk State Hospital, 112 miles away, started for remote consultation, an early distance-care test in realistic conditions.",
+          "reached_on": "2018-12",
+          "event": "The National Bank of Ukraine runs a practical e-hryvnia pilot at the end of 2018: a retail central bank digital currency issued to NBU employees for internal testing; the pilot is complete by February 2019.",
           "confidence": "medium",
           "source": {
-            "url": "https://www.unmc.edu/newsroom/2015/02/10/unmc-a-pioneer-in-telemedicine/",
-            "title": "UNMC a pioneer in telemedicine"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "1971",
-          "event": "NASA and the Indian Health Service started STARPAHC: a van with clinical equipment on the Papago reservation sent patients' x-rays to doctors by satellite and radio links, a demonstration for remote communities.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://nlm.nih.gov/nativevoices/timeline/526.html",
-            "title": "1971: NASA brings telemedicine to Tohono O'odham"
+            "url": "https://en.interfax.com.ua/news/economic/568386-amp.html",
+            "title": "NBU completes pilot e-hryvnia project, assessing prospects of tool"
           }
         },
         {
           "level": 7,
-          "reached_on": "2006",
-          "event": "Parintins (Amazonas) became the first Brazilian municipality to receive a telehealth nucleus, serving health units in the Amazon interior.",
-          "confidence": "medium",
+          "reached_on": "2019-12-27",
+          "event": "The Central Bank of The Bahamas launches the Sand Dollar pilot on Exuma with real residents and merchants.",
+          "confidence": "high",
           "source": {
-            "url": "https://agenciagov.ebc.com.br/noticias/202609/pioneiro-no-pais-nucleo-de-telessaude-de-parintins-completa-20-anos-ampliando-acesso-a-saude-na-amazonia",
-            "title": "Pioneiro no país, Núcleo de Telessaúde de Parintins completa 20 anos ampliando acesso à saúde na Amazônia"
+            "url": "https://cbdctracker.hrf.org/currency/the-bahamas",
+            "title": "CBDC Tracker: The Bahamas"
           }
-        }
-      ]
-    },
-    "tech:explainable-ai-for-administrative-decisions-8e7ba085-61ea-4283-be8e-39e8851d1f05": {
-      "level": 5,
-      "explainer": "explainable-ai-for-administrative-decisions",
-      "explainer_text": {
-        "headline": "Explainable AI shows the steps that lead from a case's facts to a government decision.",
-        "caption": "Administrators and citizens can trace how factors such as income or compliance history shaped the result, which supports review and recourse."
-      },
-      "description": [
-        "Government agencies face pressure to modernize while maintaining public trust. Black-box AI models raise concerns about fairness and bias, but traditional systems struggle with complexity. Explainable AI (XAI) addresses this by enabling AI use with transparency and accountability. XAI systems generate structured reasoning chains, mapping inputs to outputs through interpretable steps. This allows administrators and citizens to trace how factors like income or compliance history influenced decisions, ensuring due process and recourse.",
-        "The adoption of XAI in public administration combines efficiency with accountability. These systems can process cases rapidly while documenting rationales in formats suitable for administrative review. This is crucial for high-stakes domains like social services or tax audits, where errors have significant consequences. XAI also enables oversight bodies to audit decision patterns at scale, identifying systemic biases. By making AI reasoning transparent, governments can build public confidence in automated systems.",
-        "Regulatory frameworks, such as the EU's AI Act, are mandating explainability. Jurisdictions are piloting XAI for functions like permit reviews and benefit eligibility screening, generating explanation documents and interactive interfaces. As these technologies mature, they are expected to expand into more complex domains, aligning with digital government transformation and participatory democracy."
-      ],
-      "history": [
-        {
-          "level": 3,
-          "reached_on": "1983",
-          "event": "Imperial College researchers implemented the British Nationality Act 1981 as a logic program (APES shell). It decides citizenship cases and explains its conclusions. It was tested on cases and was never used by a government body.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://publications.cohubicol.com/typology/british-nationality-act-sergot-et-al-1986/",
-            "title": "British Nationality Act (Sergot et al., 1986)"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "1995",
-          "event": "Split-Up, a hybrid rule and neural-network system for Australian family-law property division. It generates explanations from Toulmin argument structures. Earliest reference is the 1995 paper by Stranieri and Zeleznikow. The page shows no trial with real users.",
-          "confidence": "low",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Split_Up_(expert_system)",
-            "title": "Split Up (expert system)"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2019,
-          "statement": "Explainable AI: peak, plateau in 2-5 years",
-          "verdict": null,
-          "about": {
-            "title": "Explainable AI",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2019-018"
-        },
-        {
-          "year": 2020,
-          "statement": "Explainable AI: peak, plateau in 5-10 years",
-          "verdict": null,
-          "about": {
-            "title": "Explainable AI",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2020-027"
-        },
-        {
-          "year": 2023,
-          "statement": "There’s a renewed call to make AI explainable—meaning, to reveal to researchers and others how systems make their forecasts and decisions.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Explainable AI (XAI)",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-286"
-        },
-        {
-          "year": 2024,
-          "statement": "Achieving full transparency into complex AI systems is difficult.",
-          "verdict": null,
-          "about": {
-            "title": "Explainable AI (XAI)",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-005"
-        },
-        {
-          "year": 2025,
-          "statement": "Explainable AI (XAI) addresses the challenge of understanding how AI systems, especially complex models like deep neural networks, reach their conclusions.",
-          "verdict": null,
-          "about": {
-            "title": "Explainable AI (XAI)",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-017"
         }
       ]
     },
@@ -7369,152 +7228,321 @@
         }
       ]
     },
-    "tech:pix-instant-payment-system-4564e666-1199-4ea1-9de4-e637cf1bb48b": {
-      "level": 9,
-      "explainer": "pix-instant-payment-system",
+    "tech:data-trusts-for-public-good-5b6d67a5-056a-4aa5-b120-196743502849": {
+      "level": 5,
+      "explainer": "data-trusts-for-public-good",
       "explainer_text": {
-        "headline": "Cash passes hand to hand, but Pix moves money between accounts in seconds, at any hour.",
-        "caption": "The payer needs only a phone number, a tax ID or a QR code, so Pix competes with cash even for small purchases."
+        "headline": "A trustee with a legal duty to people decides who may use their pooled data.",
+        "caption": "Requests are judged on public benefit, privacy and beneficiary interests, and contracts set what analysis is permitted."
       },
       "description": [
-        "Pix is an instant payment system that Brazil's central bank built and runs. It launched in November 2020. Money moves between accounts in seconds at any hour, and the payer needs only a phone number, a tax ID or a QR code.",
-        "By October 2026 it had 154 million individual users, equal to 89 percent of the adult population, and 14 million active businesses. It handled almost 80 billion transactions in 2025, and 330.5 million on a single day, 4 December 2026. The amounts are small: the median payment to a business in 2025 was R$25, which is why Pix competes with cash.",
-        "Its use has shifted. In the first year, 85 percent of transactions were between people. In October 2026, 45 percent went from people to businesses. The central bank keeps adding functions, among them recurring payments (Pix Automático) and contactless payment. As the system grows, so does the work of blocking fraud, and the bank's 2026 report gives much of its space to rules for suspect accounts and refunds."
+        "Data trusts are institutional frameworks designed to harness personal data for societal benefit while protecting individual privacy. They address the power imbalance where individuals have limited control over their data by acting as an intermediary. A trustee organization holds legal obligations to act in the best interests of data subjects, similar to financial trusts.",
+        "The operational model involves individuals granting the trust authority over specific data rights. The trust establishes governance structures, often with community representation, to define acceptable data uses. Requests for data access from researchers or agencies are evaluated against criteria for public benefit, privacy, and beneficiary interests. This process combines technical safeguards like anonymization and secure access with legal contracts specifying permitted analyses and prohibiting misuse. By aggregating data, trusts gain collective bargaining power for higher privacy standards and guaranteed public benefits.",
+        "Early implementations are emerging in healthcare and urban planning, demonstrating the ability to balance research needs with community control over information. These pilots align with movements toward participatory governance and data sovereignty. As regulatory frameworks evolve, data trusts are poised to become essential infrastructure for democratic participation in the data economy."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "2016-06-03",
+          "event": "Neil Lawrence proposed data trusts, mutual organisations managing data on members' behalf, in a Guardian op-ed.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://inverseprobability.com/2016/06/03/data-trusts",
+            "title": "Data Trusts (Guardian op-ed, republished)"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2018-12",
+          "event": "ODI ran three data trust pilots (wildlife trade, food waste, Greenwich/GLA public services) with UK government funding, Dec 2018 to Mar 2019. They tested trust designs with real data holders but created no legal trust.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://theodi.org/article/huge-appetite-for-data-trusts-according-to-new-odi-research/",
+            "title": "Huge appetite for data trusts, according to new ODI research"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2021,
+          "statement": "Technology companies have proven to be poor stewards of our personal data.",
+          "verdict": "miss",
+          "about": {
+            "title": "Data trusts",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2021-005"
+        }
+      ]
+    },
+    "tech:content-provenance-watermarking-for-multimodal-media-9caad582-e528-438d-aecc-3eb3de32b64a": {
+      "level": 8,
+      "explainer": "content-provenance-watermarking-for-multimodal-media",
+      "explainer_text": {
+        "headline": "Each capture, edit and repackaging adds a signed record, so a file's origin can be checked.",
+        "caption": "Viewers can inspect that lineage and watermarks can help flag synthetic media, though stripped metadata or re-encoding can still break the chain."
+      },
+      "description": [
+        "Multimodal provenance stacks combine invisible watermarks, signed manifests (C2PA), and tamper-evident logs so every media asset carries a verifiable birth certificate. Cameras or render engines attach hashes plus sensor telemetry at capture; editing apps append entries describing color grading, caption edits, or AI upscaling; distribution platforms re-sign the manifest when packaging for broadcast or social. Viewers can click a badge to inspect the asset’s lineage, while automated filters down-rank media lacking provenance during breaking-news cycles.",
+        "Newsrooms, memory institutions, and AI labs are piloting joint pipelines: the BBC, Adobe, Microsoft, and Leica are embedding C2PA metadata directly into cameras; YouTube experiments with provenance badges for political content; and Hollywood unions want smart contracts that log how AI-generated shots enter a production. For generative models, watermarks baked into latent spaces allow detectors to flag synthetic assets even after compression, offering regulators a way to enforce disclosure rules.",
+        "The ecosystem sits at TRL 5: standards exist, but adoption and interoperability remain uneven. Some devices strip metadata, adversaries can crop or re-encode to break chains, and privacy advocates worry about geodata leaks. In response, the Coalition for Content Provenance and Authenticity, W3C, and ISO are finalizing manifest schemas, while watermark researchers pursue resilient frequency-domain methods. As elections and Hollywood labor agreements increasingly mandate provenance, expect these cryptographic supply chains to become default infrastructure for trustworthy storytelling."
       ],
       "history": [
         {
           "level": 1,
-          "reached_on": "2016-11-08",
-          "event": "BIS CPMI report 'Fast payments' describes the principle of retail payments available to the payee at once and around the clock.",
+          "reached_on": "1993",
+          "event": "Tirkel, Rankin, Van Schyndel, Osborne and others demonstrated embedding and extraction of a spread-spectrum digital watermark ('Electronic Water Mark', DICTA 93, Macquarie University).",
           "confidence": "low",
           "source": {
-            "url": "https://www.bis.org/cpmi/publ/d154.pdf",
-            "title": "Fast payments - Enhancing the speed and availability of retail payments"
+            "url": "https://en.wikipedia.org/wiki/Digital_watermarking",
+            "title": "Digital watermarking"
           }
         },
         {
           "level": 2,
-          "reached_on": "2018-12-21",
-          "event": "The central bank publishes Communiqué 32.927 with the fundamental requirements for a Brazilian instant payment system. It ends the six-month working group of May 2018.",
+          "reached_on": "1994-02",
+          "event": "Gary Friedman (NASA JPL) proposed a digital camera that signs each image with a private key so anyone can verify it was not altered.",
           "confidence": "high",
           "source": {
-            "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2025-07/documentos-do-bc-mostram-que-bases-do-pix-foram-lancadas-em-2018",
-            "title": "Documentos do BC mostram que bases do Pix foram lançadas em 2018"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2020-03",
-          "event": "Institutions that will take part in Pix start testing the central bank's address directory (DICT) and the connectivity to the settlement platform (SPI). The tests are voluntary and run in the central bank's test environment.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.portalcontnews.com.br/bc-testa-infraestrutura-tecnologica-do-pix/",
-            "title": "BC testa infraestrutura tecnológica do PIX"
+            "url": "https://ntrs.nasa.gov/citations/19940027964",
+            "title": "The trustworthy digital camera: Restoring credibility to the photographic image"
           }
         },
         {
           "level": 6,
-          "reached_on": "2020-04",
-          "event": "The central bank starts voluntary tests of Pix's central settlement system. Participants run settlement flows and failure scenarios on simulated data.",
+          "reached_on": "2020-10-20",
+          "event": "Adobe and the CAI unveiled a preview of an attribution tool for Photoshop and Behance that adds tamper-evident creator and edit-history data, for select customers in pre-release.",
           "confidence": "medium",
           "source": {
-            "url": "https://thepaypers.com/fintech/news/central-bank-of-brazil-starts-testing-settlement-infrastructure-for-instant-payments",
-            "title": "Central Bank of Brazil starts testing settlement infrastructure for instant payments"
+            "url": "https://blog.adobe.com/en/publish/2020/10/20/content-authenticity-initiative-unveils-content-attribution-tool-within-photoshop-behance",
+            "title": "The Content Authenticity Initiative unveils content attribution tool within Photoshop and Behance"
           }
         },
         {
           "level": 7,
-          "reached_on": "2020-11-03",
-          "event": "Pix goes live in restricted operation. Only 1 to 5 percent of bank customers can send, at set hours. 1,570 transactions run on day one.",
-          "confidence": "high",
+          "reached_on": "2021-10-26",
+          "event": "Content Credentials released in beta to all Photoshop users, with Behance, Adobe Stock and the CAI Verify site supporting them.",
+          "confidence": "medium",
           "source": {
-            "url": "https://agenciabrasil.ebc.com.br/en/economia/noticia/2025-11/pix-brazils-most-important-instant-mobile-payment-method",
-            "title": "Pix: Brazil's most important instant mobile payment method"
+            "url": "https://contentauthenticity.org/blog/a-new-chapter-for-content-authenticity-photoshop-at-adobe-max-2021",
+            "title": "A New Chapter for Content Authenticity: Photoshop at Adobe MAX 2021"
           }
         },
         {
           "level": 8,
-          "reached_on": "2020-11-16",
-          "event": "Official full launch of Pix, 24 hours a day, open to every customer who registers a Pix key.",
+          "reached_on": "2023-10-26",
+          "event": "Leica launched the M11-P, the first camera with Content Credentials (C2PA) built in, on sale globally from the launch day.",
           "confidence": "high",
           "source": {
-            "url": "https://agenciabrasil.ebc.com.br/en/economia/noticia/2025-11/pix-brazils-most-important-instant-mobile-payment-method",
-            "title": "Pix: Brazil's most important instant mobile payment method"
+            "url": "https://blog.adobe.com/en/publish/2023/10/26/leica-launches-world-first-camera-with-content-credentials-built-in",
+            "title": "Leica launches world's first camera with Content Credentials built in"
           }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2023,
+          "statement": "Blockchain-based applications that track origins of digital content and permanently store original assets have been in use for years, and are now maturing.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Digital Content Provenance and Authentication",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-250"
         },
         {
-          "level": 9,
-          "reached_on": "2021-03",
-          "event": "By March 2021 most payment transfers in Brazil are Pix. It handled 478.6 million operations in April 2021, ahead of boleto, TED and DOC. By January 2022 it had 774 participants.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.agazeta.com.br/economia/pix-ja-e-a-transacao-mais-popular-do-pais-e-ultrapassa-r-1-tri-diz-bc-0521",
-            "title": "Pix já é a transação mais popular do país e ultrapassa R$ 1 tri, diz BC"
-          }
+          "year": 2024,
+          "statement": "As more and more platforms adopt AI, it becomes increasingly important for users to be able to verify the origin and authenticity of digital content.",
+          "verdict": null,
+          "about": {
+            "title": "Digital Content Provenance and Authentication",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-125"
+        },
+        {
+          "year": 2025,
+          "statement": "The rise of artificial intelligence and sophisticated content manipulation tools has created new challenges for businesses in verifying the authenticity of digital media.",
+          "verdict": null,
+          "about": {
+            "title": "Digital Content Provenance and Authentication",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-146"
         }
       ]
     },
-    "tech:biological-nitrogen-fixation-inoculants-e3ffe3a3-d731-4c19-9ea9-5a56d04d766a": {
-      "level": 9,
-      "explainer": "biological-nitrogen-fixation-inoculants",
+    "tech:ai-bias-auditing-frameworks-2fe7bbb8-2891-424d-9a87-2ae0eafcd5dc": {
+      "level": 5,
+      "explainer": "ai-bias-auditing-frameworks",
       "explainer_text": {
-        "headline": "Bacteria in soybean root nodules turn nitrogen from the air into a form the plant can use.",
-        "caption": "Brazilian farmers coat seeds with Bradyrhizobium instead of applying synthetic fertilizer, at R$8 per hectare against R$906 for equivalent nitrogen."
+        "headline": "A bias audit tests what a model decides and compares the outcomes group by group.",
+        "caption": "A government agency can see where a decision boundary disadvantages a protected group, then judge it in context."
       },
       "description": [
-        "Instead of applying synthetic nitrogen fertilizer, which is energy-intensive to produce via the Haber-Bosch process, Brazilian soybean farmers coat their seeds with Bradyrhizobium bacteria. These beneficial microbes form symbiotic relationships within root nodules, efficiently converting atmospheric nitrogen into a plant-available form. This biological process directly supplies the crop's nitrogen needs, negating the requirement for synthetic inputs.",
-        "The economic and environmental benefits are substantial. The inoculation process costs a fraction of synthetic fertilizer application (R$8/hectare versus R$906/hectare for equivalent nitrogen). Across Brazil's 27.7 million hectares of soybeans, this translates to annual savings of approximately $10.3 billion in fertilizer imports. Furthermore, it significantly reduces greenhouse gas emissions associated with both the production and application of synthetic nitrogen fertilizers.",
-        "This widespread adoption makes Brazil's soybean industry, the world's largest, remarkably resilient to global petrochemical market volatility. During the 2022 fertilizer crisis, Brazilian farmers using this biological approach were largely insulated from price spikes and supply disruptions, underscoring the strategic advantage of this sustainable agricultural practice. The technology has been recognized by Nature as a prime example of sustainable intensification."
+        "AI Bias Auditing Frameworks offer standardized methodologies and software tools to systematically inspect algorithmic decision-making systems for discriminatory patterns. These frameworks combine statistical testing, fairness metrics, and documentation protocols to evaluate AI systems for disparate outcomes across demographic groups. The technical approach involves analyzing training data, testing model outputs, and examining decision boundaries to identify potential disadvantages for protected groups. Frameworks often incorporate multiple definitions of fairness to suit different contexts.",
+        "The deployment of these auditing frameworks is driven by the risk of AI systems perpetuating or amplifying existing inequalities in public service delivery. Without oversight, AI systems can automate injustice at scale, affecting fundamental rights and access to essential services. These frameworks enable government agencies to fulfill anti-discrimination obligations, maintain public trust, and establish accountability mechanisms. They shift bias detection from an abstract principle to operational practice.",
+        "Several jurisdictions are mandating or piloting bias audits for government AI systems, particularly in high-stakes domains. Initial deployments highlight the value and complexity of these audits, often requiring contextual judgment beyond technical analysis. The field is evolving towards more comprehensive approaches integrating technical auditing with stakeholder engagement and ongoing monitoring. As regulatory frameworks mature, AI Bias Auditing Frameworks are becoming standard components of public sector technology governance."
       ],
       "history": [
         {
-          "level": 3,
-          "reached_on": "1886-09-20",
-          "event": "Hellriegel reported sand-culture experiments showing that legumes with nodules from unsterilized soil water fix atmospheric nitrogen through a microbe, and that sterilized water gave no nodules.",
+          "level": 1,
+          "reached_on": "1996-07",
+          "event": "Friedman and Nissenbaum defined bias in computer systems and set out a taxonomy of preexisting, technical and emergent bias, from 17 systems.",
           "confidence": "medium",
           "source": {
-            "url": "https://www.lindahall.org/about/news/scientist-of-the-day/hermann-hellriegel/",
-            "title": "Hermann Hellriegel - Scientist of the Day"
+            "url": "https://acawiki.org/Bias_in_Computer_Systems",
+            "title": "Bias in Computer Systems"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "2011-04-20",
+          "event": "Dwork, Hardt, Pitassi, Reingold and Zemel posted 'Fairness Through Awareness', a framework to prevent group-based discrimination in classification.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://arxiv.org/abs/1104.3913",
+            "title": "Fairness Through Awareness"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "2013-01-29",
+          "event": "Latanya Sweeney published a statistical audit of Google ad delivery across 2,184 names, finding race-linked differences.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://arxiv.org/abs/1301.6822",
+            "title": "Discrimination in Online Ad Delivery"
           }
         },
         {
           "level": 4,
-          "reached_on": "1950",
-          "event": "The Semia microbiology section of the Rio Grande do Sul state Agriculture Secretariat began selecting rhizobia strains and producing inoculants, mainly for soybean (first inoculant lot produced that year).",
-          "confidence": "low",
+          "reached_on": "2015-10-08",
+          "event": "Tramèr et al. posted FairTest, a tool to check data-driven applications for unfair treatment, and applied it to four applications.",
+          "confidence": "medium",
           "source": {
-            "url": "https://estado.rs.gov.br/laboratorio-da-secretaria-da-agricultura-celebra-70-anos-de-pesquisa-com-inoculantes",
-            "title": "Laboratório da Secretaria da Agricultura celebra 70 anos de pesquisa com inoculantes"
+            "url": "https://arxiv.org/abs/1510.02377",
+            "title": "FairTest: Discovering Unwarranted Associations in Data-Driven Applications"
           }
         },
         {
           "level": 5,
-          "reached_on": "1954",
-          "event": "The Rio Grande do Sul state lab (IPAGRO/Semia) started inoculant production on demand from the soybean-oil extraction industry, especially SAMRIG, and made the first peat inoculant in Brazil.",
+          "reached_on": "2016-05-23",
+          "event": "ProPublica audited the COMPAS risk score used in Broward County, Florida courts, using data on 7,000+ defendants, and found racial disparities in error rates.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.propublica.org/article/machine-bias-risk-assessments-in-criminal-sentencing",
+            "title": "Machine Bias"
+          }
+        }
+      ]
+    },
+    "tech:telemedicine-for-remote-and-riverine-communities-9d6b3ab5-cc10-4afa-9cc8-5148e3753e8e": {
+      "level": 7,
+      "explainer": "telemedicine-for-remote-and-riverine-communities",
+      "explainer_text": {
+        "headline": "A satellite link brings a city specialist to the river health post, so the consultation travels instead of the patient.",
+        "caption": "This cuts long journeys for essential consultations, but the post needs reliable internet and power, and solar panels are being added to help with power."
+      },
+      "description": [
+        "Telehealth networks are extending specialist medical care to remote Amazonian riverine communities and Brazil's rural interior, where patients often face days of travel to reach a hospital. These systems connect isolated health posts with urban specialists, primarily utilizing satellite internet for communication. This approach significantly reduces the burden of long-distance travel for essential medical consultations.",
+        "As of late 2026, state-level telehealth networks continue to operate, serving these remote areas. While a pilot program, UBS+Digital, initiated in 2023, is now presented as a precursor to AgSUS's Núcleo de Saúde Digital, indicating a strategic shift rather than a directly ongoing program. The primary infrastructure challenges identified in May 2026 were reliable internet connectivity and consistent power supply. Solar-powered health posts are being implemented to address these limitations, enhancing the sustainability of remote healthcare delivery.",
+        "The documented experience from the pandemic highlights the contributions of telehealth in riverside communities of Amazonas, underscoring its value in maintaining access to care during crises. Further research in Guyana's hinterland regions also points to the role of telemedicine in improving access and managing referral burdens in similarly underserved areas."
+      ],
+      "history": [
+        {
+          "level": 3,
+          "reached_on": "1905-03-22",
+          "event": "Einthoven transmitted ECGs of hospital patients over a 1.5 km telephone wire to his laboratory galvanometer (first telecardiogram), showing remote diagnostic data transfer works.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://spectrum.ieee.org/the-institute/ieee-history/forget-electrodes-the-first-ekg-machine-used-buckets-of-saline-solution-and-telephone-wire",
+            "title": "Forget Electrodes, the First EKG Machine Used Buckets of Saline Solution and Telephone Wire"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "1963",
+          "event": "Nebraska Psychiatric Institute developed and tested two-way closed-circuit television for medical purposes with grant support, a lab and campus system before the Norfolk link.",
           "confidence": "low",
           "source": {
-            "url": "https://www.agrolink.com.br/biologicos/artigo/historia-da-pesquisa-por-traz-dos-inoculantes-para-soja_482298.html",
-            "title": "História da pesquisa por trás dos inoculantes para soja"
+            "url": "https://www.unmc.edu/newsroom/wp-json/wp/v2/posts/51763",
+            "title": "UNMC a pioneer in telemedicine (UNMC Newsroom)"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "1964-12-02",
+          "event": "Two-way closed-circuit television link between Nebraska Psychiatric Institute (Omaha) and Norfolk State Hospital, 112 miles away, started for remote consultation, an early distance-care test in realistic conditions.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.unmc.edu/newsroom/2015/02/10/unmc-a-pioneer-in-telemedicine/",
+            "title": "UNMC a pioneer in telemedicine"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "1971",
+          "event": "NASA and the Indian Health Service started STARPAHC: a van with clinical equipment on the Papago reservation sent patients' x-rays to doctors by satellite and radio links, a demonstration for remote communities.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://nlm.nih.gov/nativevoices/timeline/526.html",
+            "title": "1971: NASA brings telemedicine to Tohono O'odham"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2006",
+          "event": "Parintins (Amazonas) became the first Brazilian municipality to receive a telehealth nucleus, serving health units in the Amazon interior.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://agenciagov.ebc.com.br/noticias/202609/pioneiro-no-pais-nucleo-de-telessaude-de-parintins-completa-20-anos-ampliando-acesso-a-saude-na-amazonia",
+            "title": "Pioneiro no país, Núcleo de Telessaúde de Parintins completa 20 anos ampliando acesso à saúde na Amazônia"
+          }
+        }
+      ]
+    },
+    "tech:digital-government-services-17955b34-b214-4381-8af5-76cdd3b8b72f": {
+      "level": 9,
+      "explainer": "digital-government-services",
+      "explainer_text": {
+        "headline": "One national digital ID signs a citizen in across government ministries.",
+        "caption": "In South Korea, more than 45 million citizens use it for online services, from tax filing to property transactions."
+      },
+      "description": [
+        "South Korea consistently leads the UN E-Government Development Index, making virtually all government services accessible through integrated online platforms like the Government24 portal. A national digital ID system, primarily mobile-certificate based, is utilized by over 45 million citizens, facilitating single-sign-on access across ministries for services ranging from tax filing to property transactions.",
+        "This digital advantage stems from early investment in e-government initiatives, high smartphone penetration, robust broadband infrastructure, and public acceptance of digital solutions. The country rapidly deployed digital systems for contact tracing and vaccination certification during the COVID-19 pandemic. The Korean model is now actively exported, with agencies like KISA and NIA advising governments globally and cooperation agreements signed with over 70 countries. The established digital infrastructure also supports the development of AI-driven public services, including automated eligibility checks and predictive maintenance.",
+        "While the G7 Compendium of Digital Government Services (2024) highlights global efforts, Korea's established infrastructure and widespread adoption place it at a TRL 9. Challenges remain in ensuring equitable access for all demographics, as noted in research on child-focused challenges in digital government transformation (2025)."
+      ],
+      "history": [
+        {
+          "level": 7,
+          "reached_on": "1999-04-15",
+          "event": "Seoul Metropolitan Government launched the OPEN system, which put each step of civil petition handling online for citizens to track in real time, starting with 26 procedures.",
+          "confidence": "high",
+          "source": {
+            "url": "https://seoulsolution.kr/en/node/2370",
+            "title": "Seoul OPEN System (Seoul Solution)"
           }
         },
         {
           "level": 8,
-          "reached_on": "1960",
-          "event": "The first soybean N-fixing bacteria products went on sale in Brazil in the 1960s as soybean production expanded (year approximate).",
+          "reached_on": "2002",
+          "event": "MOIS opened the G4C (Government for Citizens) portal, giving citizens internet-based civil services, after the 2001 e-Government Act.",
           "confidence": "medium",
           "source": {
-            "url": "https://revistapesquisa.fapesp.br/en/early-inoculants/",
-            "title": "Early inoculants"
+            "url": "https://www.mois.go.kr/eng/sub/a03/digitalGovernmentHistory/screen.do",
+            "title": "Digital Government History"
           }
         },
         {
           "level": 9,
-          "reached_on": "2019",
-          "event": "About 70 million soybean inoculant doses were used in Brazil in 2019, on over 90% of the planted soybean area, from several suppliers.",
+          "reached_on": "2010",
+          "event": "Korea ranked first of 192 countries in the UN E-Government Development Index (and e-Participation Index), after 13th in 2003 and 5th in 2004, and stayed in the top three through 2022.",
           "confidence": "medium",
           "source": {
-            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8578473",
-            "title": "Inoculant review for Brazil (PMC8578473)"
+            "url": "https://www.koreatimes.co.kr/amp/economy/others/20100602/korea-sets-global-trend-on-e-government-service",
+            "title": "Korea sets global trend on e-Government service"
           }
         }
       ]
@@ -7561,6 +7589,93 @@
             "url": "https://correiodoestado.com.br/cidades/areas-de-fronteiras-passam-a-ser-monitoradas-pelo-exercito/232275/",
             "title": "Áreas de fronteiras passam a ser monitoradas pelo Exército"
           }
+        }
+      ]
+    },
+    "tech:explainable-ai-for-administrative-decisions-8e7ba085-61ea-4283-be8e-39e8851d1f05": {
+      "level": 5,
+      "explainer": "explainable-ai-for-administrative-decisions",
+      "explainer_text": {
+        "headline": "Explainable AI shows the steps that lead from a case's facts to a government decision.",
+        "caption": "Administrators and citizens can trace how factors such as income or compliance history shaped the result, which supports review and recourse."
+      },
+      "description": [
+        "Government agencies face pressure to modernize while maintaining public trust. Black-box AI models raise concerns about fairness and bias, but traditional systems struggle with complexity. Explainable AI (XAI) addresses this by enabling AI use with transparency and accountability. XAI systems generate structured reasoning chains, mapping inputs to outputs through interpretable steps. This allows administrators and citizens to trace how factors like income or compliance history influenced decisions, ensuring due process and recourse.",
+        "The adoption of XAI in public administration combines efficiency with accountability. These systems can process cases rapidly while documenting rationales in formats suitable for administrative review. This is crucial for high-stakes domains like social services or tax audits, where errors have significant consequences. XAI also enables oversight bodies to audit decision patterns at scale, identifying systemic biases. By making AI reasoning transparent, governments can build public confidence in automated systems.",
+        "Regulatory frameworks, such as the EU's AI Act, are mandating explainability. Jurisdictions are piloting XAI for functions like permit reviews and benefit eligibility screening, generating explanation documents and interactive interfaces. As these technologies mature, they are expected to expand into more complex domains, aligning with digital government transformation and participatory democracy."
+      ],
+      "history": [
+        {
+          "level": 3,
+          "reached_on": "1983",
+          "event": "Imperial College researchers implemented the British Nationality Act 1981 as a logic program (APES shell). It decides citizenship cases and explains its conclusions. It was tested on cases and was never used by a government body.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://publications.cohubicol.com/typology/british-nationality-act-sergot-et-al-1986/",
+            "title": "British Nationality Act (Sergot et al., 1986)"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "1995",
+          "event": "Split-Up, a hybrid rule and neural-network system for Australian family-law property division. It generates explanations from Toulmin argument structures. Earliest reference is the 1995 paper by Stranieri and Zeleznikow. The page shows no trial with real users.",
+          "confidence": "low",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Split_Up_(expert_system)",
+            "title": "Split Up (expert system)"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2019,
+          "statement": "Explainable AI: peak, plateau in 2-5 years",
+          "verdict": null,
+          "about": {
+            "title": "Explainable AI",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2019-018"
+        },
+        {
+          "year": 2020,
+          "statement": "Explainable AI: peak, plateau in 5-10 years",
+          "verdict": null,
+          "about": {
+            "title": "Explainable AI",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2020-027"
+        },
+        {
+          "year": 2023,
+          "statement": "There’s a renewed call to make AI explainable—meaning, to reveal to researchers and others how systems make their forecasts and decisions.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Explainable AI (XAI)",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-286"
+        },
+        {
+          "year": 2024,
+          "statement": "Achieving full transparency into complex AI systems is difficult.",
+          "verdict": null,
+          "about": {
+            "title": "Explainable AI (XAI)",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-005"
+        },
+        {
+          "year": 2025,
+          "statement": "Explainable AI (XAI) addresses the challenge of understanding how AI systems, especially complex models like deep neural networks, reach their conclusions.",
+          "verdict": null,
+          "about": {
+            "title": "Explainable AI (XAI)",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-017"
         }
       ]
     },
@@ -7631,47 +7746,122 @@
         }
       ]
     },
-    "tech:digital-government-services-17955b34-b214-4381-8af5-76cdd3b8b72f": {
+    "tech:biological-nitrogen-fixation-inoculants-e3ffe3a3-d731-4c19-9ea9-5a56d04d766a": {
       "level": 9,
-      "explainer": "digital-government-services",
+      "explainer": "biological-nitrogen-fixation-inoculants",
       "explainer_text": {
-        "headline": "One national digital ID signs a citizen in across government ministries.",
-        "caption": "In South Korea, more than 45 million citizens use it for online services, from tax filing to property transactions."
+        "headline": "Bacteria in soybean root nodules turn nitrogen from the air into a form the plant can use.",
+        "caption": "Brazilian farmers coat seeds with Bradyrhizobium instead of applying synthetic fertilizer, at R$8 per hectare against R$906 for equivalent nitrogen."
       },
       "description": [
-        "South Korea consistently leads the UN E-Government Development Index, making virtually all government services accessible through integrated online platforms like the Government24 portal. A national digital ID system, primarily mobile-certificate based, is utilized by over 45 million citizens, facilitating single-sign-on access across ministries for services ranging from tax filing to property transactions.",
-        "This digital advantage stems from early investment in e-government initiatives, high smartphone penetration, robust broadband infrastructure, and public acceptance of digital solutions. The country rapidly deployed digital systems for contact tracing and vaccination certification during the COVID-19 pandemic. The Korean model is now actively exported, with agencies like KISA and NIA advising governments globally and cooperation agreements signed with over 70 countries. The established digital infrastructure also supports the development of AI-driven public services, including automated eligibility checks and predictive maintenance.",
-        "While the G7 Compendium of Digital Government Services (2024) highlights global efforts, Korea's established infrastructure and widespread adoption place it at a TRL 9. Challenges remain in ensuring equitable access for all demographics, as noted in research on child-focused challenges in digital government transformation (2025)."
+        "Instead of applying synthetic nitrogen fertilizer, which is energy-intensive to produce via the Haber-Bosch process, Brazilian soybean farmers coat their seeds with Bradyrhizobium bacteria. These beneficial microbes form symbiotic relationships within root nodules, efficiently converting atmospheric nitrogen into a plant-available form. This biological process directly supplies the crop's nitrogen needs, negating the requirement for synthetic inputs.",
+        "The economic and environmental benefits are substantial. The inoculation process costs a fraction of synthetic fertilizer application (R$8/hectare versus R$906/hectare for equivalent nitrogen). Across Brazil's 27.7 million hectares of soybeans, this translates to annual savings of approximately $10.3 billion in fertilizer imports. Furthermore, it significantly reduces greenhouse gas emissions associated with both the production and application of synthetic nitrogen fertilizers.",
+        "This widespread adoption makes Brazil's soybean industry, the world's largest, remarkably resilient to global petrochemical market volatility. During the 2022 fertilizer crisis, Brazilian farmers using this biological approach were largely insulated from price spikes and supply disruptions, underscoring the strategic advantage of this sustainable agricultural practice. The technology has been recognized by Nature as a prime example of sustainable intensification."
       ],
       "history": [
         {
-          "level": 7,
-          "reached_on": "1999-04-15",
-          "event": "Seoul Metropolitan Government launched the OPEN system, which put each step of civil petition handling online for citizens to track in real time, starting with 26 procedures.",
-          "confidence": "high",
+          "level": 3,
+          "reached_on": "1886-09-20",
+          "event": "Hellriegel reported sand-culture experiments showing that legumes with nodules from unsterilized soil water fix atmospheric nitrogen through a microbe, and that sterilized water gave no nodules.",
+          "confidence": "medium",
           "source": {
-            "url": "https://seoulsolution.kr/en/node/2370",
-            "title": "Seoul OPEN System (Seoul Solution)"
+            "url": "https://www.lindahall.org/about/news/scientist-of-the-day/hermann-hellriegel/",
+            "title": "Hermann Hellriegel - Scientist of the Day"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "1950",
+          "event": "The Semia microbiology section of the Rio Grande do Sul state Agriculture Secretariat began selecting rhizobia strains and producing inoculants, mainly for soybean (first inoculant lot produced that year).",
+          "confidence": "low",
+          "source": {
+            "url": "https://estado.rs.gov.br/laboratorio-da-secretaria-da-agricultura-celebra-70-anos-de-pesquisa-com-inoculantes",
+            "title": "Laboratório da Secretaria da Agricultura celebra 70 anos de pesquisa com inoculantes"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "1954",
+          "event": "The Rio Grande do Sul state lab (IPAGRO/Semia) started inoculant production on demand from the soybean-oil extraction industry, especially SAMRIG, and made the first peat inoculant in Brazil.",
+          "confidence": "low",
+          "source": {
+            "url": "https://www.agrolink.com.br/biologicos/artigo/historia-da-pesquisa-por-traz-dos-inoculantes-para-soja_482298.html",
+            "title": "História da pesquisa por trás dos inoculantes para soja"
           }
         },
         {
           "level": 8,
-          "reached_on": "2002",
-          "event": "MOIS opened the G4C (Government for Citizens) portal, giving citizens internet-based civil services, after the 2001 e-Government Act.",
+          "reached_on": "1960",
+          "event": "The first soybean N-fixing bacteria products went on sale in Brazil in the 1960s as soybean production expanded (year approximate).",
           "confidence": "medium",
           "source": {
-            "url": "https://www.mois.go.kr/eng/sub/a03/digitalGovernmentHistory/screen.do",
-            "title": "Digital Government History"
+            "url": "https://revistapesquisa.fapesp.br/en/early-inoculants/",
+            "title": "Early inoculants"
           }
         },
         {
           "level": 9,
-          "reached_on": "2010",
-          "event": "Korea ranked first of 192 countries in the UN E-Government Development Index (and e-Participation Index), after 13th in 2003 and 5th in 2004, and stayed in the top three through 2022.",
+          "reached_on": "2019",
+          "event": "About 70 million soybean inoculant doses were used in Brazil in 2019, on over 90% of the planted soybean area, from several suppliers.",
           "confidence": "medium",
           "source": {
-            "url": "https://www.koreatimes.co.kr/amp/economy/others/20100602/korea-sets-global-trend-on-e-government-service",
-            "title": "Korea sets global trend on e-Government service"
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8578473",
+            "title": "Inoculant review for Brazil (PMC8578473)"
+          }
+        }
+      ]
+    },
+    "tech:end-to-end-verifiable-voting-e2e-v-protocols-ff46713f-14bf-48c7-a0b7-1fbfbef2f387": {
+      "level": 7,
+      "explainer": "end-to-end-verifiable-voting-e2e-v-protocols",
+      "explainer_text": {
+        "headline": "Voters can check that their encrypted ballot is on a public board without proving to anyone how they voted.",
+        "caption": "In a mixnet design, ballots are shuffled before the count, and zero-knowledge proofs let anyone verify the tally while votes stay secret."
+      },
+      "description": [
+        "End-to-end verifiable (E2E-V) voting protocols employ advanced cryptography to address the inherent tension between ballot secrecy and election integrity. Unlike traditional systems, E2E-V allows voters to mathematically confirm their vote was recorded correctly, while enabling anyone to verify the final tally. These systems typically use mixnets or homomorphic encryption, generating zero-knowledge proofs to ensure privacy and verifiability. Voters receive a receipt to check their encrypted ballot on a public bulletin board, with cryptographic guarantees preventing proof of their vote to a third party.",
+        "The urgency for E2E-V stems from persistent concerns about electronic voting vulnerabilities and the auditability of paper systems. E2E-V shifts the trust model from institutions to mathematical proof, crucial in contexts with contested legitimacy or eroded public confidence. It empowers observers, civil society, and parties to independently verify outcomes using public cryptographic evidence, potentially reducing post-election disputes.",
+        "Several democracies have piloted or deployed E2E-V in binding elections. Ongoing research focuses on improving usability for non-technical voters, accessibility, and integration with existing infrastructure. While cryptographic security is established, voter understanding and trust are key to adoption. Efforts are underway to create intuitive interfaces and educational frameworks. As election security concerns grow, E2E-V offers a path toward more secure, transparent, and verifiable electoral systems."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1981-02",
+          "event": "Chaum publishes the mix (layered public-key encryption and shuffling) and notes it enables elections that any party can verify.",
+          "confidence": "high",
+          "source": {
+            "url": "https://people.csail.mit.edu/rivest/voting/papers/Chaum-UntraceableElectronicMailReturnAddressesAndDigitalPseudonyms.txt",
+            "title": "Untraceable Electronic Mail, Return Addresses, and Digital Pseudonyms"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2006-11-02",
+          "event": "The Punchscan E2E voting system source code is released as version 1.0 under a BSD license, a working implementation of the system.",
+          "confidence": "low",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Punchscan",
+            "title": "Punchscan"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2007-07-16",
+          "event": "At VoComp 2007, voters cast ballots in a mock election on each E2E system, including Punchscan and Pret a Voter, judged by third parties.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://electionline.org/electionline-weekly/2007/07-26",
+            "title": "electionline Weekly, 2007-07-26"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2023-03",
+          "event": "The Swiss Federal Council licenses cantons to resume e-voting trials; the Swiss Post system offers complete verifiability with verification codes and mathematical proofs, and federal law admits only completely verifiable systems.",
+          "confidence": "low",
+          "source": {
+            "url": "https://admin.ch/gov/en/start/documentation/media-releases.msg-id-93455.html",
+            "title": "Federal Council approves resumption of online voting trials"
           }
         }
       ]
@@ -7915,178 +8105,6 @@
             "relation": "same"
           },
           "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-522"
-        }
-      ]
-    },
-    "tech:content-provenance-watermarking-for-multimodal-media-9caad582-e528-438d-aecc-3eb3de32b64a": {
-      "level": 8,
-      "explainer": "content-provenance-watermarking-for-multimodal-media",
-      "explainer_text": {
-        "headline": "Each capture, edit and repackaging adds a signed record, so a file's origin can be checked.",
-        "caption": "Viewers can inspect that lineage and watermarks can help flag synthetic media, though stripped metadata or re-encoding can still break the chain."
-      },
-      "description": [
-        "Multimodal provenance stacks combine invisible watermarks, signed manifests (C2PA), and tamper-evident logs so every media asset carries a verifiable birth certificate. Cameras or render engines attach hashes plus sensor telemetry at capture; editing apps append entries describing color grading, caption edits, or AI upscaling; distribution platforms re-sign the manifest when packaging for broadcast or social. Viewers can click a badge to inspect the asset’s lineage, while automated filters down-rank media lacking provenance during breaking-news cycles.",
-        "Newsrooms, memory institutions, and AI labs are piloting joint pipelines: the BBC, Adobe, Microsoft, and Leica are embedding C2PA metadata directly into cameras; YouTube experiments with provenance badges for political content; and Hollywood unions want smart contracts that log how AI-generated shots enter a production. For generative models, watermarks baked into latent spaces allow detectors to flag synthetic assets even after compression, offering regulators a way to enforce disclosure rules.",
-        "The ecosystem sits at TRL 5: standards exist, but adoption and interoperability remain uneven. Some devices strip metadata, adversaries can crop or re-encode to break chains, and privacy advocates worry about geodata leaks. In response, the Coalition for Content Provenance and Authenticity, W3C, and ISO are finalizing manifest schemas, while watermark researchers pursue resilient frequency-domain methods. As elections and Hollywood labor agreements increasingly mandate provenance, expect these cryptographic supply chains to become default infrastructure for trustworthy storytelling."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1993",
-          "event": "Tirkel, Rankin, Van Schyndel, Osborne and others demonstrated embedding and extraction of a spread-spectrum digital watermark ('Electronic Water Mark', DICTA 93, Macquarie University).",
-          "confidence": "low",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Digital_watermarking",
-            "title": "Digital watermarking"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "1994-02",
-          "event": "Gary Friedman (NASA JPL) proposed a digital camera that signs each image with a private key so anyone can verify it was not altered.",
-          "confidence": "high",
-          "source": {
-            "url": "https://ntrs.nasa.gov/citations/19940027964",
-            "title": "The trustworthy digital camera: Restoring credibility to the photographic image"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2020-10-20",
-          "event": "Adobe and the CAI unveiled a preview of an attribution tool for Photoshop and Behance that adds tamper-evident creator and edit-history data, for select customers in pre-release.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://blog.adobe.com/en/publish/2020/10/20/content-authenticity-initiative-unveils-content-attribution-tool-within-photoshop-behance",
-            "title": "The Content Authenticity Initiative unveils content attribution tool within Photoshop and Behance"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2021-10-26",
-          "event": "Content Credentials released in beta to all Photoshop users, with Behance, Adobe Stock and the CAI Verify site supporting them.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://contentauthenticity.org/blog/a-new-chapter-for-content-authenticity-photoshop-at-adobe-max-2021",
-            "title": "A New Chapter for Content Authenticity: Photoshop at Adobe MAX 2021"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2023-10-26",
-          "event": "Leica launched the M11-P, the first camera with Content Credentials (C2PA) built in, on sale globally from the launch day.",
-          "confidence": "high",
-          "source": {
-            "url": "https://blog.adobe.com/en/publish/2023/10/26/leica-launches-world-first-camera-with-content-credentials-built-in",
-            "title": "Leica launches world's first camera with Content Credentials built in"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2023,
-          "statement": "Blockchain-based applications that track origins of digital content and permanently store original assets have been in use for years, and are now maturing.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Digital Content Provenance and Authentication",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-250"
-        },
-        {
-          "year": 2024,
-          "statement": "As more and more platforms adopt AI, it becomes increasingly important for users to be able to verify the origin and authenticity of digital content.",
-          "verdict": null,
-          "about": {
-            "title": "Digital Content Provenance and Authentication",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-125"
-        },
-        {
-          "year": 2025,
-          "statement": "The rise of artificial intelligence and sophisticated content manipulation tools has created new challenges for businesses in verifying the authenticity of digital media.",
-          "verdict": null,
-          "about": {
-            "title": "Digital Content Provenance and Authentication",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-146"
-        }
-      ]
-    },
-    "tech:central-bank-digital-currencies-cbdcs-5018d3e2-57f2-40f1-bd2b-41b3b5c0218c": {
-      "level": 7,
-      "explainer": "central-bank-digital-currencies-cbdcs",
-      "explainer_text": {
-        "headline": "Money issued by a central bank can carry a condition that decides when a payment goes through.",
-        "caption": "Payments can be automated and tracked, which also gives the issuer new control over how money moves."
-      },
-      "description": [
-        "Central Bank Digital Currencies (CBDCs) are sovereign digital tokens issued and controlled by central banks, distinct from private cryptocurrencies. They operate on centralized or distributed ledger technologies, enabling precise transaction tracking and programmable features. A common model involves a two-tier system where central banks issue currency to commercial banks, who then distribute it to end-users, though direct central bank accounts are also explored. These programmable features allow for conditional payments, automated tax collection, and real-time monetary policy transmission.",
-        "The development of CBDCs addresses declining cash usage, the rise of private digital payments, and concerns over financial sovereignty. For governments, they offer enhanced monetary policy effectiveness through direct stimulus, potential negative interest rates, and granular control over money velocity. CBDCs also provide central banks with real-time economic insights, aiding in inflation monitoring and risk assessment. Geopolitically, they can reduce reliance on dollar-based systems, facilitate alternative cross-border settlements, and enable precise enforcement of sanctions or capital controls.",
-        "Several governments have moved beyond research, with some running large-scale pilots. The Bahamas launched the Sand Dollar, and the Eastern Caribbean Currency Union deployed DCash. These implementations showcase diverse applications, including offline payments, instant remittances, and programmable welfare distribution. As technological capabilities mature and geopolitical dynamics evolve, CBDCs are poised to become critical infrastructure, potentially fragmenting the global financial system and offering new tools for economic statecraft."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1985-10",
-          "event": "David Chaum describes in Communications of the ACM a payment system in which a bank issues digitally signed numeric notes (blind signatures) that individuals spend as electronic cash: the principle of bank-issued digital money.",
-          "confidence": "low",
-          "source": {
-            "url": "https://nakamotoinstitute.org/library/security-without-identification/",
-            "title": "Security Without Identification: Card Computers to Make Big Brother Obsolete"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "1987",
-          "event": "James Tobin proposes that central banks offer the public currency on deposit (deposited currency accounts), transferable by order, an application of central bank money for the public.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.bis.org/publ/qtrpdf/r_qt1709f.htm",
-            "title": "BIS Quarterly Review, September 2017: Central bank digital currencies (Box on deposited currency accounts)"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "2015-05-26",
-          "event": "Danezis and Meiklejohn publish RSCoin, a central-bank-controlled cryptocurrency framework, with experimental evaluation of the key function.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://arxiv.org/abs/1505.06895",
-            "title": "Centrally Banked Cryptocurrencies"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2017-03-09",
-          "event": "MAS concludes Project Ubin Phase 1: a proof-of-concept of inter-bank payments with a tokenised Singapore dollar on a private Ethereum ledger, built with R3, a bank consortium and BCS Information Systems.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.mas.gov.sg/schemes-and-initiatives/project-ubin",
-            "title": "Project Ubin"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2018-12",
-          "event": "The National Bank of Ukraine runs a practical e-hryvnia pilot at the end of 2018: a retail central bank digital currency issued to NBU employees for internal testing; the pilot is complete by February 2019.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.interfax.com.ua/news/economic/568386-amp.html",
-            "title": "NBU completes pilot e-hryvnia project, assessing prospects of tool"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2019-12-27",
-          "event": "The Central Bank of The Bahamas launches the Sand Dollar pilot on Exuma with real residents and merchants.",
-          "confidence": "high",
-          "source": {
-            "url": "https://cbdctracker.hrf.org/currency/the-bahamas",
-            "title": "CBDC Tracker: The Bahamas"
-          }
         }
       ]
     }

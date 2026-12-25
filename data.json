@@ -6780,15 +6780,6 @@
     "tech:digital-twin-governance-platforms-9cc006c8-3c3d-4fc1-9a1c-e42ec412c322": {
       "level": 7,
       "explainer": "digital-twin-governance-platforms",
-      "explainer_text": {
-        "headline": "A policy is tried on a virtual replica of government systems before it reaches the real ones.",
-        "caption": "Decision-makers can explore ripple effects across linked systems before committing resources."
-      },
-      "description": [
-        "Digital twin governance platforms create comprehensive virtual replicas of governmental systems and urban infrastructure by integrating real-time data from IoT sensors and administrative datasets. Machine learning synchronizes these digital representations with real-world conditions, while scenario modeling engines simulate the cascading effects of policy interventions across interconnected systems. These platforms utilize agent-based modeling, computational fluid dynamics, and econometric models to provide a holistic simulation environment for testing policy decisions against realistic constraints.",
-        "The core challenge addressed is the inherent complexity and unpredictability of policy implementation. Traditional methods often overlook unintended consequences arising from intricate interdependencies within urban and national systems. These platforms enable decision-makers to explore ripple effects before committing resources, testing policy variations against different economic, demographic, or climate scenarios. This is crucial for long-term infrastructure investments and facilitates evidence-based stakeholder engagement by visualizing policy impacts.",
-        "Early implementations are emerging in national governments and metropolitan regions for economic policy coordination and infrastructure planning. Pilot programs in smart city contexts and research initiatives have demonstrated feasibility. The platforms show promise for climate adaptation planning and are evolving towards simulating social equity and environmental justice outcomes, positioning them as essential tools for proactive, evidence-informed governance."
-      ],
       "history": [
         {
           "level": 3,
@@ -6835,15 +6826,6 @@
     "tech:interoperable-public-data-spaces-cd39c472-b3e0-4e10-b73a-1a2a078caa18": {
       "level": 8,
       "explainer": "interoperable-public-data-spaces",
-      "explainer_text": {
-        "headline": "The question travels to the data, and the records stay with the agency that holds them.",
-        "caption": "Institutions can analyse data together across borders while each keeps control of its own."
-      },
-      "description": [
-        "Interoperable Public Data Spaces address the fragmentation of public data across government agencies and borders, which hinders effective policy-making and service delivery. These systems utilize federated architectures, allowing data to remain distributed while being discoverable and accessible under defined conditions. Standardized metadata, common data models, and secure access protocols enable cross-institutional data querying and analysis without physical transfers. Privacy-preserving computation and granular access controls protect sensitive information.",
-        "This approach balances the need for data-driven decision-making with citizen privacy and institutional autonomy. Participants maintain data sovereignty while contributing to collective intelligence, crucial for high-sensitivity domains like healthcare and urban planning. Early implementations in European jurisdictions for health, agriculture, and procurement demonstrate the model's potential and complexity, highlighting the need for technical interoperability alongside legal harmonization and organizational change.",
-        "As governments face complex, cross-boundary policy challenges, the demand for secure, privacy-preserving data collaboration grows. Interoperable data spaces are becoming standard infrastructure for public administration, requiring governance models that balance transparency, security, innovation, and accountability to serve the public interest."
-      ],
       "history": [
         {
           "level": 2,
@@ -6919,505 +6901,58 @@
         }
       ]
     },
-    "tech:end-to-end-verifiable-voting-e2e-v-protocols-ff46713f-14bf-48c7-a0b7-1fbfbef2f387": {
-      "level": 7,
-      "explainer": "end-to-end-verifiable-voting-e2e-v-protocols",
+    "tech:explainable-artificial-intelligence-xai-570a1087-5a63-4254-a54d-fb5be4f2ff8b": {
+      "level": 8,
+      "explainer": "explainable-artificial-intelligence-xai",
       "explainer_text": {
-        "headline": "Voters can check that their encrypted ballot is on a public board without proving to anyone how they voted.",
-        "caption": "In a mixnet design, ballots are shuffled before the count, and zero-knowledge proofs let anyone verify the tally while votes stay secret."
+        "headline": "Explainable AI opens the black box, so people can understand why a model made a decision.",
+        "caption": "People can then check that the decision is fair and appropriate, and find problems to fix."
       },
       "description": [
-        "End-to-end verifiable (E2E-V) voting protocols employ advanced cryptography to address the inherent tension between ballot secrecy and election integrity. Unlike traditional systems, E2E-V allows voters to mathematically confirm their vote was recorded correctly, while enabling anyone to verify the final tally. These systems typically use mixnets or homomorphic encryption, generating zero-knowledge proofs to ensure privacy and verifiability. Voters receive a receipt to check their encrypted ballot on a public bulletin board, with cryptographic guarantees preventing proof of their vote to a third party.",
-        "The urgency for E2E-V stems from persistent concerns about electronic voting vulnerabilities and the auditability of paper systems. E2E-V shifts the trust model from institutions to mathematical proof, crucial in contexts with contested legitimacy or eroded public confidence. It empowers observers, civil society, and parties to independently verify outcomes using public cryptographic evidence, potentially reducing post-election disputes.",
-        "Several democracies have piloted or deployed E2E-V in binding elections. Ongoing research focuses on improving usability for non-technical voters, accessibility, and integration with existing infrastructure. While cryptographic security is established, voter understanding and trust are key to adoption. Efforts are underway to create intuitive interfaces and educational frameworks. As election security concerns grow, E2E-V offers a path toward more secure, transparent, and verifiable electoral systems."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1981-02",
-          "event": "Chaum publishes the mix (layered public-key encryption and shuffling) and notes it enables elections that any party can verify.",
-          "confidence": "high",
-          "source": {
-            "url": "https://people.csail.mit.edu/rivest/voting/papers/Chaum-UntraceableElectronicMailReturnAddressesAndDigitalPseudonyms.txt",
-            "title": "Untraceable Electronic Mail, Return Addresses, and Digital Pseudonyms"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2006-11-02",
-          "event": "The Punchscan E2E voting system source code is released as version 1.0 under a BSD license, a working implementation of the system.",
-          "confidence": "low",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Punchscan",
-            "title": "Punchscan"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2007-07-16",
-          "event": "At VoComp 2007, voters cast ballots in a mock election on each E2E system, including Punchscan and Pret a Voter, judged by third parties.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://electionline.org/electionline-weekly/2007/07-26",
-            "title": "electionline Weekly, 2007-07-26"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2023-03",
-          "event": "The Swiss Federal Council licenses cantons to resume e-voting trials; the Swiss Post system offers complete verifiability with verification codes and mathematical proofs, and federal law admits only completely verifiable systems.",
-          "confidence": "low",
-          "source": {
-            "url": "https://admin.ch/gov/en/start/documentation/media-releases.msg-id-93455.html",
-            "title": "Federal Council approves resumption of online voting trials"
-          }
-        }
-      ]
-    },
-    "tech:single-dose-dengue-vaccine-butantan-dv-f305a934-146c-4103-bee1-6a5741889e3f": {
-      "level": 9,
-      "explainer": "single-dose-dengue-vaccine-butantan-dv",
-      "explainer_text": {
-        "headline": "One dose of weakened live virus prepares the body for dengue before it arrives.",
-        "caption": "Over a five-year trial, efficacy against symptomatic dengue was 65 percent, while protection against dengue types 3 and 4 could not be measured."
-      },
-      "description": [
-        "Butantan-DV is a live attenuated dengue vaccine that needs one dose. It grew out of research at the US National Institute of Allergy and Infectious Diseases, and Brazil's Instituto Butantan ran the clinical trial and makes the vaccine. Brazil's regulator approved it in late 2025 for people aged 12 to 59.",
-        "The phase 3 trial gave 16,235 people aged 2 to 59 the vaccine or a placebo. Over five years, efficacy against symptomatic dengue was 65 percent, and 80.5 percent against severe dengue or dengue with warning signs. It worked in people with and without an earlier infection, but better in those who had one (77 against 59 percent). The trial saw no cases of dengue types 3 and 4, so it could not measure protection against them.",
-        "Vaccination in the public health system began in February 2026 with primary care workers. Butantan planned 2.6 million doses for the first half of that year and about 100 million over three years. One dose matters most where a second visit is hard to arrange. The limit is supply."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1996-06",
-          "event": "NIAID (Men, Bray, Clark, Chanock, Lai) reported that deletions in the 3' noncoding region of dengue type 4 virus restrict growth and change viremia and immunogenicity in rhesus monkeys. This is the origin of the Δ30 attenuation that every Butantan-DV component carries.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC190271/",
-            "title": "Dengue type 4 virus mutants containing deletions in the 3' noncoding region of the RNA genome: analysis of growth restriction in cell culture and altered viremia pattern and immunogenicity in rhesus monkeys (J Virol 70(6):3930-3937)"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "2004-10-21",
-          "event": "NIAID inventors (Whitehead et al.) filed a patent for a tetravalent dengue vaccine in which all four serotypes carry the common Δ30 deletion, the design that became TV003/Butantan-DV. The first tetravalent experiment came in 2005-05.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://patents.google.com/patent/US7517531B2/en",
-            "title": "US7517531B2 - Dengue tetravalent vaccine containing a common 30 nucleotide deletion in the 3'-UTR of dengue types 1,2,3, and 4, or antigenic chimeric dengue viruses 1,2,3, and 4"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "2005-05",
-          "event": "NIAID reported live attenuated tetravalent dengue formulations (TV-1 to TV-3) that seroconverted rhesus monkeys to all four serotypes after one dose.",
-          "confidence": "low",
-          "source": {
-            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1082773",
-            "title": "Recombinant, Live-Attenuated Tetravalent Dengue Virus Vaccine Formulations Induce a Balanced, Broad, and Protective Neutralizing Antibody Response against Each of the Four Serotypes in Rhesus Monkeys"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2010-08",
-          "event": "NIAID phase 1 randomized placebo-controlled trials of single-dose TV003 and TV005 in flavivirus-naive adults began enrolling in Baltimore and Burlington.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4612392",
-            "title": "Robust and Balanced Immune Responses to All 4 Dengue Virus Serotypes Following Administration of a Single Dose of a Live Attenuated Tetravalent Dengue Vaccine"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2016-02",
-          "event": "Instituto Butantan began the phase 3 efficacy trial of single-dose Butantan-DV in Brazil, enrolling 16,235 participants.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.cidrap.umn.edu/dengue/new-single-dose-dengue-vaccine-shows-80-protection",
-            "title": "New single-dose dengue vaccine shows 80% protection"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2025-11-26",
-          "event": "Anvisa approved Butantan-DV for ages 12 to 59, the first single-dose dengue vaccine approved.",
-          "confidence": "high",
-          "source": {
-            "url": "https://agenciabrasil.ebc.com.br/en/saude/noticia/2025-11/dengue-brazil-launches-its-first-single-dose-vaccine",
-            "title": "Dengue: Brazil launches its first single-dose vaccine"
-          }
-        }
-      ]
-    },
-    "tech:biological-nitrogen-fixation-inoculants-e3ffe3a3-d731-4c19-9ea9-5a56d04d766a": {
-      "level": 9,
-      "explainer": "biological-nitrogen-fixation-inoculants",
-      "explainer_text": {
-        "headline": "Bacteria in soybean root nodules turn nitrogen from the air into a form the plant can use.",
-        "caption": "Brazilian farmers coat seeds with Bradyrhizobium instead of applying synthetic fertilizer, at R$8 per hectare against R$906 for equivalent nitrogen."
-      },
-      "description": [
-        "Instead of applying synthetic nitrogen fertilizer, which is energy-intensive to produce via the Haber-Bosch process, Brazilian soybean farmers coat their seeds with Bradyrhizobium bacteria. These beneficial microbes form symbiotic relationships within root nodules, efficiently converting atmospheric nitrogen into a plant-available form. This biological process directly supplies the crop's nitrogen needs, negating the requirement for synthetic inputs.",
-        "The economic and environmental benefits are substantial. The inoculation process costs a fraction of synthetic fertilizer application (R$8/hectare versus R$906/hectare for equivalent nitrogen). Across Brazil's 27.7 million hectares of soybeans, this translates to annual savings of approximately $10.3 billion in fertilizer imports. Furthermore, it significantly reduces greenhouse gas emissions associated with both the production and application of synthetic nitrogen fertilizers.",
-        "This widespread adoption makes Brazil's soybean industry, the world's largest, remarkably resilient to global petrochemical market volatility. During the 2022 fertilizer crisis, Brazilian farmers using this biological approach were largely insulated from price spikes and supply disruptions, underscoring the strategic advantage of this sustainable agricultural practice. The technology has been recognized by Nature as a prime example of sustainable intensification."
+        "Explainable Artificial Intelligence (XAI) encompasses techniques and methods that make AI system decisions, predictions, and behaviors understandable to humans. As AI systems become more complex and are deployed in critical applications, the ability to understand why an AI made a particular decision becomes essential for trust, debugging, compliance, and ethical oversight. XAI techniques include model interpretability methods that reveal how models work, post-hoc explanation systems that explain decisions after they're made, and inherently interpretable models designed to be understandable from the start.",
+        "The technology addresses the \"black box\" problem where complex AI systems make decisions that humans cannot understand or verify. This is particularly critical in regulated industries, high-stakes applications, and situations where decisions affect people's lives or rights. XAI enables stakeholders to understand AI reasoning, verify that decisions are fair and appropriate, debug problems, and build trust in AI systems. Applications include financial services where decisions must be explainable for regulatory compliance, healthcare where doctors need to understand AI recommendations, and legal systems where decisions must be justifiable.",
+        "At TRL 5, explainable AI techniques are available and being integrated into AI systems, though balancing explainability with performance remains a challenge. The technology faces obstacles including the trade-off between model complexity and explainability, ensuring explanations are accurate and not misleading, developing explanations that are useful to different audiences, and maintaining performance while adding explainability. However, as regulations require AI explainability and trust becomes essential for adoption, XAI becomes increasingly important."
       ],
       "history": [
         {
           "level": 3,
-          "reached_on": "1886-09-20",
-          "event": "Hellriegel reported sand-culture experiments showing that legumes with nodules from unsterilized soil water fix atmospheric nitrogen through a microbe, and that sterilized water gave no nodules.",
+          "reached_on": "1975-02",
+          "event": "Stanford's MYCIN team published a working explanation facility that justifies the program's therapy recommendations and lets users query its rules.",
           "confidence": "medium",
           "source": {
-            "url": "https://www.lindahall.org/about/news/scientist-of-the-day/hermann-hellriegel/",
-            "title": "Hermann Hellriegel - Scientist of the Day"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "1950",
-          "event": "The Semia microbiology section of the Rio Grande do Sul state Agriculture Secretariat began selecting rhizobia strains and producing inoculants, mainly for soybean (first inoculant lot produced that year).",
-          "confidence": "low",
-          "source": {
-            "url": "https://estado.rs.gov.br/laboratorio-da-secretaria-da-agricultura-celebra-70-anos-de-pesquisa-com-inoculantes",
-            "title": "Laboratório da Secretaria da Agricultura celebra 70 anos de pesquisa com inoculantes"
+            "url": "https://aitopics.org/doc/classics:86450BD8",
+            "title": "Computer-based consultations in clinical therapeutics: Explanation and rule-acquisition capabilities of the MYCIN system"
           }
         },
         {
           "level": 5,
-          "reached_on": "1954",
-          "event": "The Rio Grande do Sul state lab (IPAGRO/Semia) started inoculant production on demand from the soybean-oil extraction industry, especially SAMRIG, and made the first peat inoculant in Brazil.",
-          "confidence": "low",
-          "source": {
-            "url": "https://www.agrolink.com.br/biologicos/artigo/historia-da-pesquisa-por-traz-dos-inoculantes-para-soja_482298.html",
-            "title": "História da pesquisa por trás dos inoculantes para soja"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "1960",
-          "event": "The first soybean N-fixing bacteria products went on sale in Brazil in the 1960s as soybean production expanded (year approximate).",
+          "reached_on": "2018-05",
+          "event": "DARPA XAI performers demonstrated initial implementations of their explainable learning systems and presented pilot study results from Phase 1.",
           "confidence": "medium",
           "source": {
-            "url": "https://revistapesquisa.fapesp.br/en/early-inoculants/",
-            "title": "Early inoculants"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "2019",
-          "event": "About 70 million soybean inoculant doses were used in Brazil in 2019, on over 90% of the planted soybean area, from several suppliers.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8578473",
-            "title": "Inoculant review for Brazil (PMC8578473)"
-          }
-        }
-      ]
-    },
-    "tech:sisfron-integrated-border-monitoring-system-b82e7e5d-f3c6-410c-b20c-819b83e66a41": {
-      "level": 7,
-      "explainer": "sisfron-integrated-border-monitoring-system",
-      "explainer_text": {
-        "headline": "SISFRON joins separate border sensors into one command-and-control network.",
-        "caption": "The Brazilian Army gets persistent surveillance of remote borders where conventional patrols are insufficient."
-      },
-      "description": [
-        "The Sistema Integrado de Monitoramento de Fronteiras (SISFRON) is Brazil's strategic program to monitor and protect its 16,886 km of land borders, shared with 10 countries. The system integrates ground radar, electro-optical sensors, unmanned aerial vehicles, satellite communications, and a command-and-control network into a unified border surveillance platform managed by the Brazilian Army.",
-        "Brazil's borders traverse remote terrains like the Amazon rainforest and Pantanal wetlands, presenting challenges from drug trafficking, illegal mining, and smuggling. SISFRON provides persistent surveillance in these inaccessible areas through a layered sensor architecture. The program is being deployed in phases across military commands, representing a significant C4I border integration effort in the developing world.",
-        "While some components are imported, the system architecture and integration are Brazilian, fostering sovereign expertise in large-scale military sensor fusion. This program addresses persistent security challenges where conventional patrols are insufficient, demonstrating a practical application of integrated surveillance technology in a vast and complex environment."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "2011",
-          "event": "FAPESP's Pesquisa FAPESP states that SISFRON was conceived in 2011. It traces the idea and the system to the Amazon surveillance system SIVAM.",
-          "confidence": "low",
-          "source": {
-            "url": "https://revistapesquisa.fapesp.br/vigilancia-na-fronteira/",
-            "title": "Vigilância na fronteira"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2014-10-24",
-          "event": "The Army demonstrated the SISFRON pilot project to Defence Minister Celso Amorim. Savis (Embraer group) ran the implementation. The system had radars, electromagnetic and optronic sensors, tactical components and satellite communication.",
-          "confidence": "high",
-          "source": {
-            "url": "https://www.forte.jor.br/2014/10/27/sistema-de-monitoramento-de-fronteiras-comeca-sisfron-a-operar-em-novembro-no-mato-grosso-do-sul/",
-            "title": "Sistema de monitoramento de fronteiras (Sisfron) começa a operar em novembro no Mato Grosso do Sul"
+            "url": "https://www.darpa.mil/research/programs/explainable-artificial-intelligence",
+            "title": "Explainable Artificial Intelligence (XAI)"
           }
         },
         {
           "level": 7,
-          "reached_on": "2014-11-13",
-          "event": "The Brazilian Army launched the SISFRON pilot phase in operation at the 4th Mechanized Cavalry Brigade in Dourados, Mato Grosso do Sul, after two years of preparation.",
+          "reached_on": "2018-10",
+          "event": "Prestige Financial Services, an auto lender, replaced legacy scoring with ZestFinance's fully explainable machine learning underwriting model and ran it in live lending.",
           "confidence": "medium",
           "source": {
-            "url": "https://correiodoestado.com.br/cidades/areas-de-fronteiras-passam-a-ser-monitoradas-pelo-exercito/232275/",
-            "title": "Áreas de fronteiras passam a ser monitoradas pelo Exército"
-          }
-        }
-      ]
-    },
-    "tech:pix-instant-payment-system-4564e666-1199-4ea1-9de4-e637cf1bb48b": {
-      "level": 9,
-      "explainer": "pix-instant-payment-system",
-      "explainer_text": {
-        "headline": "Cash passes hand to hand, but Pix moves money between accounts in seconds, at any hour.",
-        "caption": "The payer needs only a phone number, a tax ID or a QR code, so Pix competes with cash even for small purchases."
-      },
-      "description": [
-        "Pix is an instant payment system that Brazil's central bank built and runs. It launched in November 2020. Money moves between accounts in seconds at any hour, and the payer needs only a phone number, a tax ID or a QR code.",
-        "By October 2026 it had 154 million individual users, equal to 89 percent of the adult population, and 14 million active businesses. It handled almost 80 billion transactions in 2025, and 330.5 million on a single day, 4 December 2026. The amounts are small: the median payment to a business in 2025 was R$25, which is why Pix competes with cash.",
-        "Its use has shifted. In the first year, 85 percent of transactions were between people. In October 2026, 45 percent went from people to businesses. The central bank keeps adding functions, among them recurring payments (Pix Automático) and contactless payment. As the system grows, so does the work of blocking fraud, and the bank's 2026 report gives much of its space to rules for suspect accounts and refunds."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "2016-11-08",
-          "event": "BIS CPMI report 'Fast payments' describes the principle of retail payments available to the payee at once and around the clock.",
-          "confidence": "low",
-          "source": {
-            "url": "https://www.bis.org/cpmi/publ/d154.pdf",
-            "title": "Fast payments - Enhancing the speed and availability of retail payments"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "2018-12-21",
-          "event": "The central bank publishes Communiqué 32.927 with the fundamental requirements for a Brazilian instant payment system. It ends the six-month working group of May 2018.",
-          "confidence": "high",
-          "source": {
-            "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2025-07/documentos-do-bc-mostram-que-bases-do-pix-foram-lancadas-em-2018",
-            "title": "Documentos do BC mostram que bases do Pix foram lançadas em 2018"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2020-03",
-          "event": "Institutions that will take part in Pix start testing the central bank's address directory (DICT) and the connectivity to the settlement platform (SPI). The tests are voluntary and run in the central bank's test environment.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.portalcontnews.com.br/bc-testa-infraestrutura-tecnologica-do-pix/",
-            "title": "BC testa infraestrutura tecnológica do PIX"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2020-04",
-          "event": "The central bank starts voluntary tests of Pix's central settlement system. Participants run settlement flows and failure scenarios on simulated data.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://thepaypers.com/fintech/news/central-bank-of-brazil-starts-testing-settlement-infrastructure-for-instant-payments",
-            "title": "Central Bank of Brazil starts testing settlement infrastructure for instant payments"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2020-11-03",
-          "event": "Pix goes live in restricted operation. Only 1 to 5 percent of bank customers can send, at set hours. 1,570 transactions run on day one.",
-          "confidence": "high",
-          "source": {
-            "url": "https://agenciabrasil.ebc.com.br/en/economia/noticia/2025-11/pix-brazils-most-important-instant-mobile-payment-method",
-            "title": "Pix: Brazil's most important instant mobile payment method"
+            "url": "https://www.autoremarketing.com/?p=48167",
+            "title": "Prestige Financial Services deploys artificial intelligence for subprime underwriting"
           }
         },
         {
           "level": 8,
-          "reached_on": "2020-11-16",
-          "event": "Official full launch of Pix, 24 hours a day, open to every customer who registers a Pix key.",
-          "confidence": "high",
-          "source": {
-            "url": "https://agenciabrasil.ebc.com.br/en/economia/noticia/2025-11/pix-brazils-most-important-instant-mobile-payment-method",
-            "title": "Pix: Brazil's most important instant mobile payment method"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "2021-03",
-          "event": "By March 2021 most payment transfers in Brazil are Pix. It handled 478.6 million operations in April 2021, ahead of boleto, TED and DOC. By January 2022 it had 774 participants.",
+          "reached_on": "2019-11-21",
+          "event": "Google Cloud made AI Explanations (feature attribution) available for models on AutoML Tables and Cloud AI Platform Predictions.",
           "confidence": "medium",
           "source": {
-            "url": "https://www.agazeta.com.br/economia/pix-ja-e-a-transacao-mais-popular-do-pais-e-ultrapassa-r-1-tri-diz-bc-0521",
-            "title": "Pix já é a transação mais popular do país e ultrapassa R$ 1 tri, diz BC"
+            "url": "https://cloud.google.com/blog/products/ai-machine-learning/google-cloud-ai-explanations-to-increase-fairness-responsibility-and-trust",
+            "title": "Increasing transparency with Google Cloud Explainable AI"
           }
-        }
-      ]
-    },
-    "tech:digital-government-services-17955b34-b214-4381-8af5-76cdd3b8b72f": {
-      "level": 9,
-      "explainer": "digital-government-services",
-      "explainer_text": {
-        "headline": "One national digital ID signs a citizen in across government ministries.",
-        "caption": "In South Korea, more than 45 million citizens use it for online services, from tax filing to property transactions."
-      },
-      "description": [
-        "South Korea consistently leads the UN E-Government Development Index, making virtually all government services accessible through integrated online platforms like the Government24 portal. A national digital ID system, primarily mobile-certificate based, is utilized by over 45 million citizens, facilitating single-sign-on access across ministries for services ranging from tax filing to property transactions.",
-        "This digital advantage stems from early investment in e-government initiatives, high smartphone penetration, robust broadband infrastructure, and public acceptance of digital solutions. The country rapidly deployed digital systems for contact tracing and vaccination certification during the COVID-19 pandemic. The Korean model is now actively exported, with agencies like KISA and NIA advising governments globally and cooperation agreements signed with over 70 countries. The established digital infrastructure also supports the development of AI-driven public services, including automated eligibility checks and predictive maintenance.",
-        "While the G7 Compendium of Digital Government Services (2024) highlights global efforts, Korea's established infrastructure and widespread adoption place it at a TRL 9. Challenges remain in ensuring equitable access for all demographics, as noted in research on child-focused challenges in digital government transformation (2025)."
-      ],
-      "history": [
-        {
-          "level": 7,
-          "reached_on": "1999-04-15",
-          "event": "Seoul Metropolitan Government launched the OPEN system, which put each step of civil petition handling online for citizens to track in real time, starting with 26 procedures.",
-          "confidence": "high",
-          "source": {
-            "url": "https://seoulsolution.kr/en/node/2370",
-            "title": "Seoul OPEN System (Seoul Solution)"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2002",
-          "event": "MOIS opened the G4C (Government for Citizens) portal, giving citizens internet-based civil services, after the 2001 e-Government Act.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.mois.go.kr/eng/sub/a03/digitalGovernmentHistory/screen.do",
-            "title": "Digital Government History"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "2010",
-          "event": "Korea ranked first of 192 countries in the UN E-Government Development Index (and e-Participation Index), after 13th in 2003 and 5th in 2004, and stayed in the top three through 2022.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.koreatimes.co.kr/amp/economy/others/20100602/korea-sets-global-trend-on-e-government-service",
-            "title": "Korea sets global trend on e-Government service"
-          }
-        }
-      ]
-    },
-    "tech:ai-bias-auditing-frameworks-2fe7bbb8-2891-424d-9a87-2ae0eafcd5dc": {
-      "level": 5,
-      "explainer": "ai-bias-auditing-frameworks",
-      "explainer_text": {
-        "headline": "A bias audit tests what a model decides and compares the outcomes group by group.",
-        "caption": "A government agency can see where a decision boundary disadvantages a protected group, then judge it in context."
-      },
-      "description": [
-        "AI Bias Auditing Frameworks offer standardized methodologies and software tools to systematically inspect algorithmic decision-making systems for discriminatory patterns. These frameworks combine statistical testing, fairness metrics, and documentation protocols to evaluate AI systems for disparate outcomes across demographic groups. The technical approach involves analyzing training data, testing model outputs, and examining decision boundaries to identify potential disadvantages for protected groups. Frameworks often incorporate multiple definitions of fairness to suit different contexts.",
-        "The deployment of these auditing frameworks is driven by the risk of AI systems perpetuating or amplifying existing inequalities in public service delivery. Without oversight, AI systems can automate injustice at scale, affecting fundamental rights and access to essential services. These frameworks enable government agencies to fulfill anti-discrimination obligations, maintain public trust, and establish accountability mechanisms. They shift bias detection from an abstract principle to operational practice.",
-        "Several jurisdictions are mandating or piloting bias audits for government AI systems, particularly in high-stakes domains. Initial deployments highlight the value and complexity of these audits, often requiring contextual judgment beyond technical analysis. The field is evolving towards more comprehensive approaches integrating technical auditing with stakeholder engagement and ongoing monitoring. As regulatory frameworks mature, AI Bias Auditing Frameworks are becoming standard components of public sector technology governance."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1996-07",
-          "event": "Friedman and Nissenbaum defined bias in computer systems and set out a taxonomy of preexisting, technical and emergent bias, from 17 systems.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://acawiki.org/Bias_in_Computer_Systems",
-            "title": "Bias in Computer Systems"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "2011-04-20",
-          "event": "Dwork, Hardt, Pitassi, Reingold and Zemel posted 'Fairness Through Awareness', a framework to prevent group-based discrimination in classification.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://arxiv.org/abs/1104.3913",
-            "title": "Fairness Through Awareness"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "2013-01-29",
-          "event": "Latanya Sweeney published a statistical audit of Google ad delivery across 2,184 names, finding race-linked differences.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://arxiv.org/abs/1301.6822",
-            "title": "Discrimination in Online Ad Delivery"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2015-10-08",
-          "event": "Tramèr et al. posted FairTest, a tool to check data-driven applications for unfair treatment, and applied it to four applications.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://arxiv.org/abs/1510.02377",
-            "title": "FairTest: Discovering Unwarranted Associations in Data-Driven Applications"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2016-05-23",
-          "event": "ProPublica audited the COMPAS risk score used in Broward County, Florida courts, using data on 7,000+ defendants, and found racial disparities in error rates.",
-          "confidence": "high",
-          "source": {
-            "url": "https://www.propublica.org/article/machine-bias-risk-assessments-in-criminal-sentencing",
-            "title": "Machine Bias"
-          }
-        }
-      ]
-    },
-    "tech:biometric-digital-national-identity-systems-4454eab2-aab7-4073-b5ec-b0ffafc673a4": {
-      "level": 9,
-      "explainer": "biometric-digital-national-identity-systems",
-      "explainer_text": {
-        "headline": "A biometric enrolment becomes one national ID that many services can build on.",
-        "caption": "Nigeria's system passed 100 million enrolments by July 2026, while the linking of services to national IDs is still under way."
-      },
-      "description": [
-        "As of late 2026, Nigeria, Ghana, and Kenya are actively deploying national biometric identity systems. Nigeria's National Identification Number (NIN) system, managed by the NIMC, has surpassed 100 million enrollments as of July 2026. Ghana's national ID program, the Ghana Card, is a biometric system operational by December 2026. Kenya's Maisha Namba, which reportedly replaced the Huduma Namba, is also a key digital ID initiative, having been extended to children aged 7 to 17 in June 2026.",
-        "These national identity systems are establishing a foundational digital identity layer. This layer is crucial for enabling access to a range of essential services, including financial inclusion, government welfare programs, SIM card registration, and various other digital services. The significant enrollment figures, particularly in Nigeria, demonstrate the scale at which these foundational identity infrastructures are being built.",
-        "The adoption and expansion of these systems highlight a growing trend in public sector technology adoption for identity management. While enrollment numbers are substantial, the full integration and universal accessibility of all potential services remain ongoing processes. The systems in Nigeria, Ghana, and Kenya represent functional prototypes within their operational national environments."
-      ],
-      "history": [
-        {
-          "level": 7,
-          "reached_on": "1988",
-          "event": "Botswana inaugurated an automated fingerprint identification system (AFIS) for the Omang national ID cards to preclude duplicate registrations.",
-          "confidence": "low",
-          "source": {
-            "url": "https://apc.org/node/40247",
-            "title": "APC article on Botswana national ID (Omang)"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "1998-07",
-          "event": "Botswana's New Omang national ID system with AFIS went live. Face Technologies won the contract, with Sagem AFIS software. Cards carried photo and thumbprint, and over 450,000 were completed by July 1999.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://itweb.co.za/article/botswana-id-cards-take-on-a-new-face/KBpdg7pPrW97LEew",
-            "title": "Botswana ID cards take on a new face"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "2026-07",
-          "event": "Nigeria's NIMC reported more than 136 million Nigerians and legal residents enrolled in the National Identity Database. Ghana, Kenya, South Africa and Botswana also run biometric national IDs.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://idtechwire.com/nigeria-intensifies-national-digital-id-enrolment-under-new-nimc-act/",
-            "title": "Nigeria intensifies national digital ID enrolment under new NIMC act"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2022,
-          "statement": "Digital identity systems authenticate citizens and enable them to interact with their government and its private sector partners.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Digital Identity Programs",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-290"
-        },
-        {
-          "year": 2023,
-          "statement": "Digital identity systems authenticate citizens and enable them to interact with their government and its privatesector partners.",
-          "verdict": "renamed",
-          "about": {
-            "title": "Digital Identity Programs",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-491"
         }
       ]
     },
@@ -7508,77 +7043,182 @@
         }
       ]
     },
-    "tech:central-bank-digital-currencies-cbdcs-5018d3e2-57f2-40f1-bd2b-41b3b5c0218c": {
-      "level": 7,
-      "explainer": "central-bank-digital-currencies-cbdcs",
+    "tech:pix-instant-payment-system-4564e666-1199-4ea1-9de4-e637cf1bb48b": {
+      "level": 9,
+      "explainer": "pix-instant-payment-system",
       "explainer_text": {
-        "headline": "Money issued by a central bank can carry a condition that decides when a payment goes through.",
-        "caption": "Payments can be automated and tracked, which also gives the issuer new control over how money moves."
+        "headline": "Cash passes hand to hand, but Pix moves money between accounts in seconds, at any hour.",
+        "caption": "The payer needs only a phone number, a tax ID or a QR code, so Pix competes with cash even for small purchases."
       },
       "description": [
-        "Central Bank Digital Currencies (CBDCs) are sovereign digital tokens issued and controlled by central banks, distinct from private cryptocurrencies. They operate on centralized or distributed ledger technologies, enabling precise transaction tracking and programmable features. A common model involves a two-tier system where central banks issue currency to commercial banks, who then distribute it to end-users, though direct central bank accounts are also explored. These programmable features allow for conditional payments, automated tax collection, and real-time monetary policy transmission.",
-        "The development of CBDCs addresses declining cash usage, the rise of private digital payments, and concerns over financial sovereignty. For governments, they offer enhanced monetary policy effectiveness through direct stimulus, potential negative interest rates, and granular control over money velocity. CBDCs also provide central banks with real-time economic insights, aiding in inflation monitoring and risk assessment. Geopolitically, they can reduce reliance on dollar-based systems, facilitate alternative cross-border settlements, and enable precise enforcement of sanctions or capital controls.",
-        "Several governments have moved beyond research, with some running large-scale pilots. The Bahamas launched the Sand Dollar, and the Eastern Caribbean Currency Union deployed DCash. These implementations showcase diverse applications, including offline payments, instant remittances, and programmable welfare distribution. As technological capabilities mature and geopolitical dynamics evolve, CBDCs are poised to become critical infrastructure, potentially fragmenting the global financial system and offering new tools for economic statecraft."
+        "Pix is an instant payment system that Brazil's central bank built and runs. It launched in November 2020. Money moves between accounts in seconds at any hour, and the payer needs only a phone number, a tax ID or a QR code.",
+        "By October 2026 it had 154 million individual users, equal to 89 percent of the adult population, and 14 million active businesses. It handled almost 80 billion transactions in 2025, and 330.5 million on a single day, 4 December 2026. The amounts are small: the median payment to a business in 2025 was R$25, which is why Pix competes with cash.",
+        "Its use has shifted. In the first year, 85 percent of transactions were between people. In October 2026, 45 percent went from people to businesses. The central bank keeps adding functions, among them recurring payments (Pix Automático) and contactless payment. As the system grows, so does the work of blocking fraud, and the bank's 2026 report gives much of its space to rules for suspect accounts and refunds."
       ],
       "history": [
         {
           "level": 1,
-          "reached_on": "1985-10",
-          "event": "David Chaum describes in Communications of the ACM a payment system in which a bank issues digitally signed numeric notes (blind signatures) that individuals spend as electronic cash: the principle of bank-issued digital money.",
+          "reached_on": "2016-11-08",
+          "event": "BIS CPMI report 'Fast payments' describes the principle of retail payments available to the payee at once and around the clock.",
           "confidence": "low",
           "source": {
-            "url": "https://nakamotoinstitute.org/library/security-without-identification/",
-            "title": "Security Without Identification: Card Computers to Make Big Brother Obsolete"
+            "url": "https://www.bis.org/cpmi/publ/d154.pdf",
+            "title": "Fast payments - Enhancing the speed and availability of retail payments"
           }
         },
         {
           "level": 2,
-          "reached_on": "1987",
-          "event": "James Tobin proposes that central banks offer the public currency on deposit (deposited currency accounts), transferable by order, an application of central bank money for the public.",
-          "confidence": "medium",
+          "reached_on": "2018-12-21",
+          "event": "The central bank publishes Communiqué 32.927 with the fundamental requirements for a Brazilian instant payment system. It ends the six-month working group of May 2018.",
+          "confidence": "high",
           "source": {
-            "url": "https://www.bis.org/publ/qtrpdf/r_qt1709f.htm",
-            "title": "BIS Quarterly Review, September 2017: Central bank digital currencies (Box on deposited currency accounts)"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "2015-05-26",
-          "event": "Danezis and Meiklejohn publish RSCoin, a central-bank-controlled cryptocurrency framework, with experimental evaluation of the key function.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://arxiv.org/abs/1505.06895",
-            "title": "Centrally Banked Cryptocurrencies"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2017-03-09",
-          "event": "MAS concludes Project Ubin Phase 1: a proof-of-concept of inter-bank payments with a tokenised Singapore dollar on a private Ethereum ledger, built with R3, a bank consortium and BCS Information Systems.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.mas.gov.sg/schemes-and-initiatives/project-ubin",
-            "title": "Project Ubin"
+            "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2025-07/documentos-do-bc-mostram-que-bases-do-pix-foram-lancadas-em-2018",
+            "title": "Documentos do BC mostram que bases do Pix foram lançadas em 2018"
           }
         },
         {
           "level": 5,
-          "reached_on": "2018-12",
-          "event": "The National Bank of Ukraine runs a practical e-hryvnia pilot at the end of 2018: a retail central bank digital currency issued to NBU employees for internal testing; the pilot is complete by February 2019.",
+          "reached_on": "2020-03",
+          "event": "Institutions that will take part in Pix start testing the central bank's address directory (DICT) and the connectivity to the settlement platform (SPI). The tests are voluntary and run in the central bank's test environment.",
           "confidence": "medium",
           "source": {
-            "url": "https://en.interfax.com.ua/news/economic/568386-amp.html",
-            "title": "NBU completes pilot e-hryvnia project, assessing prospects of tool"
+            "url": "https://www.portalcontnews.com.br/bc-testa-infraestrutura-tecnologica-do-pix/",
+            "title": "BC testa infraestrutura tecnológica do PIX"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2020-04",
+          "event": "The central bank starts voluntary tests of Pix's central settlement system. Participants run settlement flows and failure scenarios on simulated data.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://thepaypers.com/fintech/news/central-bank-of-brazil-starts-testing-settlement-infrastructure-for-instant-payments",
+            "title": "Central Bank of Brazil starts testing settlement infrastructure for instant payments"
           }
         },
         {
           "level": 7,
-          "reached_on": "2019-12-27",
-          "event": "The Central Bank of The Bahamas launches the Sand Dollar pilot on Exuma with real residents and merchants.",
+          "reached_on": "2020-11-03",
+          "event": "Pix goes live in restricted operation. Only 1 to 5 percent of bank customers can send, at set hours. 1,570 transactions run on day one.",
           "confidence": "high",
           "source": {
-            "url": "https://cbdctracker.hrf.org/currency/the-bahamas",
-            "title": "CBDC Tracker: The Bahamas"
+            "url": "https://agenciabrasil.ebc.com.br/en/economia/noticia/2025-11/pix-brazils-most-important-instant-mobile-payment-method",
+            "title": "Pix: Brazil's most important instant mobile payment method"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2020-11-16",
+          "event": "Official full launch of Pix, 24 hours a day, open to every customer who registers a Pix key.",
+          "confidence": "high",
+          "source": {
+            "url": "https://agenciabrasil.ebc.com.br/en/economia/noticia/2025-11/pix-brazils-most-important-instant-mobile-payment-method",
+            "title": "Pix: Brazil's most important instant mobile payment method"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2021-03",
+          "event": "By March 2021 most payment transfers in Brazil are Pix. It handled 478.6 million operations in April 2021, ahead of boleto, TED and DOC. By January 2022 it had 774 participants.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.agazeta.com.br/economia/pix-ja-e-a-transacao-mais-popular-do-pais-e-ultrapassa-r-1-tri-diz-bc-0521",
+            "title": "Pix já é a transação mais popular do país e ultrapassa R$ 1 tri, diz BC"
+          }
+        }
+      ]
+    },
+    "tech:algorithmic-auditing-ab6ea2ae-77b3-443c-aacf-50b0f33a2ace": {
+      "level": 8,
+      "explainer": "algorithmic-auditing",
+      "explainer_text": {
+        "headline": "An audit examines an AI system's data, logic and outcomes to test it for bias.",
+        "caption": "Potential issues, such as a gap between groups, can be identified before they cause damage."
+      },
+      "description": [
+        "Algorithmic auditing involves the systematic evaluation of automated systems, including AI models and decision-making processes, to assess their performance, fairness, bias, robustness, security, and compliance with regulations and ethical standards. Audits examine how algorithms function, the data they utilize, their decision-making logic, and the outcomes they produce. Techniques employed include code review, statistical analysis of inputs and outputs, bias and discrimination testing, red-teaming for vulnerabilities, and continuous monitoring of system behavior. Independent third-party audits are often conducted to ensure objectivity and foster trust.",
+        "This technology addresses growing concerns surrounding algorithmic decision-making as AI systems are increasingly deployed in critical applications that impact individuals' lives, rights, and opportunities. Auditing offers transparency, accountability, and assurance that systems operate as intended and do not cause harm. Regular audits can identify potential issues before they cause damage, ensure regulatory compliance, and build public trust in automated systems. Applications span hiring algorithms, credit scoring, criminal justice AI, and compliance with frameworks like GDPR.",
+        "At TRL 5, algorithmic auditing methodologies and tools are available, though standardization and widespread adoption are still developing. Challenges include auditing complex 'black-box' AI systems, defining appropriate standards and metrics, ensuring auditor access and expertise, and maintaining audit currency as systems evolve. However, as regulations mandate algorithmic accountability and trust becomes crucial for AI adoption, auditing's importance is growing."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1996-07",
+          "event": "Friedman and Nissenbaum described bias in computer systems and argued that freedom from bias is a criterion to judge systems, the principle behind auditing algorithms for bias.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://acawiki.org/Bias_in_Computer_Systems",
+            "title": "Bias in Computer Systems"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "2008",
+          "event": "Citron's 'Technological Due Process' set out a framework to check automated government decision systems for errors in the rules coded into them: a structured quality-control model for their transparency, accountability and accuracy. The article ran no experiment.",
+          "confidence": "low",
+          "source": {
+            "url": "https://repository.library.washu.edu/law_lawreview/vol85/iss6/2/",
+            "title": "Technological Due Process, 85 Wash. U. L. Rev. 1249 (2008)"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "2013-01-29",
+          "event": "Sweeney ran an external audit of Google AdSense ad delivery with 2,184 names and found statistically significant racial discrimination.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://arxiv.org/abs/1301.6822",
+            "title": "Discrimination in Online Ad Delivery"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2014-08-27",
+          "event": "Datta, Tschantz and Datta built AdFisher, a lab-built tool that runs automated randomized controlled experiments on Google ads and tests for differences, for example by gender.",
+          "confidence": "high",
+          "source": {
+            "url": "https://arxiv.org/html/1408.6491",
+            "title": "Automated Experiments on Ad Privacy Settings: A Tale of Opacity, Choice, and Discrimination"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2016-05-23",
+          "event": "ProPublica audited the COMPAS recidivism scores of Northpointe on more than 7,000 people arrested in Broward County, Florida, and found racial error-rate disparities.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.propublica.org/article/machine-bias-risk-assessments-in-criminal-sentencing",
+            "title": "Machine Bias"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2018-05",
+          "event": "At F8 2018, Facebook presented Fairness Flow, an internal tool that measures bias in its ML systems for or against groups of people. Facebook first used it on its own internal job board, then spread it to other teams.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.theringer.com/2018/5/3/17314522/facebook-f8-ethics-ai-scandal",
+            "title": "Facebook F8 ethics and AI (The Ringer, 2018-05-03)"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2018-05-09",
+          "event": "ORCAA, the firm of Cathy O'Neil, was reported to sell third-party algorithm audits. It had six clients when MIT Technology Review covered it.",
+          "confidence": "low",
+          "source": {
+            "url": "https://www.technologyreview.com/the-download/611113/a-new-company-audits-algorithms-to-see-how-biased-they-are/",
+            "title": "A new company audits algorithms to see how biased they are"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2024-11",
+          "event": "The first 19 very large online platforms and search engines published their first mandatory independent audit reports under the Digital Services Act, by several audit firms.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://dsa-observatory.eu/2025/06/11/shortcomings-of-the-first-dsa-audits-and-how-to-do-better/",
+            "title": "Shortcomings of the first DSA Audits and how to do better"
           }
         }
       ]
@@ -7750,6 +7390,410 @@
         }
       ]
     },
+    "tech:content-provenance-watermarking-for-multimodal-media-9caad582-e528-438d-aecc-3eb3de32b64a": {
+      "level": 8,
+      "explainer": "content-provenance-watermarking-for-multimodal-media",
+      "explainer_text": {
+        "headline": "Each capture, edit and repackaging adds a signed record, so a file's origin can be checked.",
+        "caption": "Viewers can inspect that lineage and watermarks can help flag synthetic media, though stripped metadata or re-encoding can still break the chain."
+      },
+      "description": [
+        "Multimodal provenance stacks combine invisible watermarks, signed manifests (C2PA), and tamper-evident logs so every media asset carries a verifiable birth certificate. Cameras or render engines attach hashes plus sensor telemetry at capture; editing apps append entries describing color grading, caption edits, or AI upscaling; distribution platforms re-sign the manifest when packaging for broadcast or social. Viewers can click a badge to inspect the asset’s lineage, while automated filters down-rank media lacking provenance during breaking-news cycles.",
+        "Newsrooms, memory institutions, and AI labs are piloting joint pipelines: the BBC, Adobe, Microsoft, and Leica are embedding C2PA metadata directly into cameras; YouTube experiments with provenance badges for political content; and Hollywood unions want smart contracts that log how AI-generated shots enter a production. For generative models, watermarks baked into latent spaces allow detectors to flag synthetic assets even after compression, offering regulators a way to enforce disclosure rules.",
+        "The ecosystem sits at TRL 5: standards exist, but adoption and interoperability remain uneven. Some devices strip metadata, adversaries can crop or re-encode to break chains, and privacy advocates worry about geodata leaks. In response, the Coalition for Content Provenance and Authenticity, W3C, and ISO are finalizing manifest schemas, while watermark researchers pursue resilient frequency-domain methods. As elections and Hollywood labor agreements increasingly mandate provenance, expect these cryptographic supply chains to become default infrastructure for trustworthy storytelling."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1993",
+          "event": "Tirkel, Rankin, Van Schyndel, Osborne and others demonstrated embedding and extraction of a spread-spectrum digital watermark ('Electronic Water Mark', DICTA 93, Macquarie University).",
+          "confidence": "low",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Digital_watermarking",
+            "title": "Digital watermarking"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "1994-02",
+          "event": "Gary Friedman (NASA JPL) proposed a digital camera that signs each image with a private key so anyone can verify it was not altered.",
+          "confidence": "high",
+          "source": {
+            "url": "https://ntrs.nasa.gov/citations/19940027964",
+            "title": "The trustworthy digital camera: Restoring credibility to the photographic image"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2020-10-20",
+          "event": "Adobe and the CAI unveiled a preview of an attribution tool for Photoshop and Behance that adds tamper-evident creator and edit-history data, for select customers in pre-release.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://blog.adobe.com/en/publish/2020/10/20/content-authenticity-initiative-unveils-content-attribution-tool-within-photoshop-behance",
+            "title": "The Content Authenticity Initiative unveils content attribution tool within Photoshop and Behance"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2021-10-26",
+          "event": "Content Credentials released in beta to all Photoshop users, with Behance, Adobe Stock and the CAI Verify site supporting them.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://contentauthenticity.org/blog/a-new-chapter-for-content-authenticity-photoshop-at-adobe-max-2021",
+            "title": "A New Chapter for Content Authenticity: Photoshop at Adobe MAX 2021"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2023-10-26",
+          "event": "Leica launched the M11-P, the first camera with Content Credentials (C2PA) built in, on sale globally from the launch day.",
+          "confidence": "high",
+          "source": {
+            "url": "https://blog.adobe.com/en/publish/2023/10/26/leica-launches-world-first-camera-with-content-credentials-built-in",
+            "title": "Leica launches world's first camera with Content Credentials built in"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2023,
+          "statement": "Blockchain-based applications that track origins of digital content and permanently store original assets have been in use for years, and are now maturing.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Digital Content Provenance and Authentication",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-250"
+        },
+        {
+          "year": 2024,
+          "statement": "As more and more platforms adopt AI, it becomes increasingly important for users to be able to verify the origin and authenticity of digital content.",
+          "verdict": null,
+          "about": {
+            "title": "Digital Content Provenance and Authentication",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-125"
+        },
+        {
+          "year": 2025,
+          "statement": "The rise of artificial intelligence and sophisticated content manipulation tools has created new challenges for businesses in verifying the authenticity of digital media.",
+          "verdict": null,
+          "about": {
+            "title": "Digital Content Provenance and Authentication",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-146"
+        }
+      ]
+    },
+    "tech:end-to-end-verifiable-voting-e2e-v-protocols-ff46713f-14bf-48c7-a0b7-1fbfbef2f387": {
+      "level": 7,
+      "explainer": "end-to-end-verifiable-voting-e2e-v-protocols",
+      "explainer_text": {
+        "headline": "Voters can check that their encrypted ballot is on a public board without proving to anyone how they voted.",
+        "caption": "In a mixnet design, ballots are shuffled before the count, and zero-knowledge proofs let anyone verify the tally while votes stay secret."
+      },
+      "description": [
+        "End-to-end verifiable (E2E-V) voting protocols employ advanced cryptography to address the inherent tension between ballot secrecy and election integrity. Unlike traditional systems, E2E-V allows voters to mathematically confirm their vote was recorded correctly, while enabling anyone to verify the final tally. These systems typically use mixnets or homomorphic encryption, generating zero-knowledge proofs to ensure privacy and verifiability. Voters receive a receipt to check their encrypted ballot on a public bulletin board, with cryptographic guarantees preventing proof of their vote to a third party.",
+        "The urgency for E2E-V stems from persistent concerns about electronic voting vulnerabilities and the auditability of paper systems. E2E-V shifts the trust model from institutions to mathematical proof, crucial in contexts with contested legitimacy or eroded public confidence. It empowers observers, civil society, and parties to independently verify outcomes using public cryptographic evidence, potentially reducing post-election disputes.",
+        "Several democracies have piloted or deployed E2E-V in binding elections. Ongoing research focuses on improving usability for non-technical voters, accessibility, and integration with existing infrastructure. While cryptographic security is established, voter understanding and trust are key to adoption. Efforts are underway to create intuitive interfaces and educational frameworks. As election security concerns grow, E2E-V offers a path toward more secure, transparent, and verifiable electoral systems."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1981-02",
+          "event": "Chaum publishes the mix (layered public-key encryption and shuffling) and notes it enables elections that any party can verify.",
+          "confidence": "high",
+          "source": {
+            "url": "https://people.csail.mit.edu/rivest/voting/papers/Chaum-UntraceableElectronicMailReturnAddressesAndDigitalPseudonyms.txt",
+            "title": "Untraceable Electronic Mail, Return Addresses, and Digital Pseudonyms"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2006-11-02",
+          "event": "The Punchscan E2E voting system source code is released as version 1.0 under a BSD license, a working implementation of the system.",
+          "confidence": "low",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Punchscan",
+            "title": "Punchscan"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2007-07-16",
+          "event": "At VoComp 2007, voters cast ballots in a mock election on each E2E system, including Punchscan and Pret a Voter, judged by third parties.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://electionline.org/electionline-weekly/2007/07-26",
+            "title": "electionline Weekly, 2007-07-26"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2023-03",
+          "event": "The Swiss Federal Council licenses cantons to resume e-voting trials; the Swiss Post system offers complete verifiability with verification codes and mathematical proofs, and federal law admits only completely verifiable systems.",
+          "confidence": "low",
+          "source": {
+            "url": "https://admin.ch/gov/en/start/documentation/media-releases.msg-id-93455.html",
+            "title": "Federal Council approves resumption of online voting trials"
+          }
+        }
+      ]
+    },
+    "tech:central-bank-digital-currencies-cbdcs-5018d3e2-57f2-40f1-bd2b-41b3b5c0218c": {
+      "level": 7,
+      "explainer": "central-bank-digital-currencies-cbdcs",
+      "explainer_text": {
+        "headline": "Money issued by a central bank can carry a condition that decides when a payment goes through.",
+        "caption": "Payments can be automated and tracked, which also gives the issuer new control over how money moves."
+      },
+      "description": [
+        "Central Bank Digital Currencies (CBDCs) are sovereign digital tokens issued and controlled by central banks, distinct from private cryptocurrencies. They operate on centralized or distributed ledger technologies, enabling precise transaction tracking and programmable features. A common model involves a two-tier system where central banks issue currency to commercial banks, who then distribute it to end-users, though direct central bank accounts are also explored. These programmable features allow for conditional payments, automated tax collection, and real-time monetary policy transmission.",
+        "The development of CBDCs addresses declining cash usage, the rise of private digital payments, and concerns over financial sovereignty. For governments, they offer enhanced monetary policy effectiveness through direct stimulus, potential negative interest rates, and granular control over money velocity. CBDCs also provide central banks with real-time economic insights, aiding in inflation monitoring and risk assessment. Geopolitically, they can reduce reliance on dollar-based systems, facilitate alternative cross-border settlements, and enable precise enforcement of sanctions or capital controls.",
+        "Several governments have moved beyond research, with some running large-scale pilots. The Bahamas launched the Sand Dollar, and the Eastern Caribbean Currency Union deployed DCash. These implementations showcase diverse applications, including offline payments, instant remittances, and programmable welfare distribution. As technological capabilities mature and geopolitical dynamics evolve, CBDCs are poised to become critical infrastructure, potentially fragmenting the global financial system and offering new tools for economic statecraft."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1985-10",
+          "event": "David Chaum describes in Communications of the ACM a payment system in which a bank issues digitally signed numeric notes (blind signatures) that individuals spend as electronic cash: the principle of bank-issued digital money.",
+          "confidence": "low",
+          "source": {
+            "url": "https://nakamotoinstitute.org/library/security-without-identification/",
+            "title": "Security Without Identification: Card Computers to Make Big Brother Obsolete"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "1987",
+          "event": "James Tobin proposes that central banks offer the public currency on deposit (deposited currency accounts), transferable by order, an application of central bank money for the public.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.bis.org/publ/qtrpdf/r_qt1709f.htm",
+            "title": "BIS Quarterly Review, September 2017: Central bank digital currencies (Box on deposited currency accounts)"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "2015-05-26",
+          "event": "Danezis and Meiklejohn publish RSCoin, a central-bank-controlled cryptocurrency framework, with experimental evaluation of the key function.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://arxiv.org/abs/1505.06895",
+            "title": "Centrally Banked Cryptocurrencies"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2017-03-09",
+          "event": "MAS concludes Project Ubin Phase 1: a proof-of-concept of inter-bank payments with a tokenised Singapore dollar on a private Ethereum ledger, built with R3, a bank consortium and BCS Information Systems.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.mas.gov.sg/schemes-and-initiatives/project-ubin",
+            "title": "Project Ubin"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2018-12",
+          "event": "The National Bank of Ukraine runs a practical e-hryvnia pilot at the end of 2018: a retail central bank digital currency issued to NBU employees for internal testing; the pilot is complete by February 2019.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.interfax.com.ua/news/economic/568386-amp.html",
+            "title": "NBU completes pilot e-hryvnia project, assessing prospects of tool"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2019-12-27",
+          "event": "The Central Bank of The Bahamas launches the Sand Dollar pilot on Exuma with real residents and merchants.",
+          "confidence": "high",
+          "source": {
+            "url": "https://cbdctracker.hrf.org/currency/the-bahamas",
+            "title": "CBDC Tracker: The Bahamas"
+          }
+        }
+      ]
+    },
+    "tech:biometric-digital-national-identity-systems-4454eab2-aab7-4073-b5ec-b0ffafc673a4": {
+      "level": 9,
+      "explainer": "biometric-digital-national-identity-systems",
+      "explainer_text": {
+        "headline": "A biometric enrolment becomes one national ID that many services can build on.",
+        "caption": "Nigeria's system passed 100 million enrolments by July 2026, while the linking of services to national IDs is still under way."
+      },
+      "description": [
+        "As of late 2026, Nigeria, Ghana, and Kenya are actively deploying national biometric identity systems. Nigeria's National Identification Number (NIN) system, managed by the NIMC, has surpassed 100 million enrollments as of July 2026. Ghana's national ID program, the Ghana Card, is a biometric system operational by December 2026. Kenya's Maisha Namba, which reportedly replaced the Huduma Namba, is also a key digital ID initiative, having been extended to children aged 7 to 17 in June 2026.",
+        "These national identity systems are establishing a foundational digital identity layer. This layer is crucial for enabling access to a range of essential services, including financial inclusion, government welfare programs, SIM card registration, and various other digital services. The significant enrollment figures, particularly in Nigeria, demonstrate the scale at which these foundational identity infrastructures are being built.",
+        "The adoption and expansion of these systems highlight a growing trend in public sector technology adoption for identity management. While enrollment numbers are substantial, the full integration and universal accessibility of all potential services remain ongoing processes. The systems in Nigeria, Ghana, and Kenya represent functional prototypes within their operational national environments."
+      ],
+      "history": [
+        {
+          "level": 7,
+          "reached_on": "1988",
+          "event": "Botswana inaugurated an automated fingerprint identification system (AFIS) for the Omang national ID cards to preclude duplicate registrations.",
+          "confidence": "low",
+          "source": {
+            "url": "https://apc.org/node/40247",
+            "title": "APC article on Botswana national ID (Omang)"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "1998-07",
+          "event": "Botswana's New Omang national ID system with AFIS went live. Face Technologies won the contract, with Sagem AFIS software. Cards carried photo and thumbprint, and over 450,000 were completed by July 1999.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://itweb.co.za/article/botswana-id-cards-take-on-a-new-face/KBpdg7pPrW97LEew",
+            "title": "Botswana ID cards take on a new face"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2026-07",
+          "event": "Nigeria's NIMC reported more than 136 million Nigerians and legal residents enrolled in the National Identity Database. Ghana, Kenya, South Africa and Botswana also run biometric national IDs.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://idtechwire.com/nigeria-intensifies-national-digital-id-enrolment-under-new-nimc-act/",
+            "title": "Nigeria intensifies national digital ID enrolment under new NIMC act"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2022,
+          "statement": "Digital identity systems authenticate citizens and enable them to interact with their government and its private sector partners.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Digital Identity Programs",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-290"
+        },
+        {
+          "year": 2023,
+          "statement": "Digital identity systems authenticate citizens and enable them to interact with their government and its privatesector partners.",
+          "verdict": "renamed",
+          "about": {
+            "title": "Digital Identity Programs",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-491"
+        }
+      ]
+    },
+    "tech:sisfron-integrated-border-monitoring-system-b82e7e5d-f3c6-410c-b20c-819b83e66a41": {
+      "level": 7,
+      "explainer": "sisfron-integrated-border-monitoring-system",
+      "explainer_text": {
+        "headline": "SISFRON joins separate border sensors into one command-and-control network.",
+        "caption": "The Brazilian Army gets persistent surveillance of remote borders where conventional patrols are insufficient."
+      },
+      "description": [
+        "The Sistema Integrado de Monitoramento de Fronteiras (SISFRON) is Brazil's strategic program to monitor and protect its 16,886 km of land borders, shared with 10 countries. The system integrates ground radar, electro-optical sensors, unmanned aerial vehicles, satellite communications, and a command-and-control network into a unified border surveillance platform managed by the Brazilian Army.",
+        "Brazil's borders traverse remote terrains like the Amazon rainforest and Pantanal wetlands, presenting challenges from drug trafficking, illegal mining, and smuggling. SISFRON provides persistent surveillance in these inaccessible areas through a layered sensor architecture. The program is being deployed in phases across military commands, representing a significant C4I border integration effort in the developing world.",
+        "While some components are imported, the system architecture and integration are Brazilian, fostering sovereign expertise in large-scale military sensor fusion. This program addresses persistent security challenges where conventional patrols are insufficient, demonstrating a practical application of integrated surveillance technology in a vast and complex environment."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "2011",
+          "event": "FAPESP's Pesquisa FAPESP states that SISFRON was conceived in 2011. It traces the idea and the system to the Amazon surveillance system SIVAM.",
+          "confidence": "low",
+          "source": {
+            "url": "https://revistapesquisa.fapesp.br/vigilancia-na-fronteira/",
+            "title": "Vigilância na fronteira"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2014-10-24",
+          "event": "The Army demonstrated the SISFRON pilot project to Defence Minister Celso Amorim. Savis (Embraer group) ran the implementation. The system had radars, electromagnetic and optronic sensors, tactical components and satellite communication.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.forte.jor.br/2014/10/27/sistema-de-monitoramento-de-fronteiras-comeca-sisfron-a-operar-em-novembro-no-mato-grosso-do-sul/",
+            "title": "Sistema de monitoramento de fronteiras (Sisfron) começa a operar em novembro no Mato Grosso do Sul"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2014-11-13",
+          "event": "The Brazilian Army launched the SISFRON pilot phase in operation at the 4th Mechanized Cavalry Brigade in Dourados, Mato Grosso do Sul, after two years of preparation.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://correiodoestado.com.br/cidades/areas-de-fronteiras-passam-a-ser-monitoradas-pelo-exercito/232275/",
+            "title": "Áreas de fronteiras passam a ser monitoradas pelo Exército"
+          }
+        }
+      ]
+    },
+    "tech:biological-nitrogen-fixation-inoculants-e3ffe3a3-d731-4c19-9ea9-5a56d04d766a": {
+      "level": 9,
+      "explainer": "biological-nitrogen-fixation-inoculants",
+      "explainer_text": {
+        "headline": "Bacteria in soybean root nodules turn nitrogen from the air into a form the plant can use.",
+        "caption": "Brazilian farmers coat seeds with Bradyrhizobium instead of applying synthetic fertilizer, at R$8 per hectare against R$906 for equivalent nitrogen."
+      },
+      "description": [
+        "Instead of applying synthetic nitrogen fertilizer, which is energy-intensive to produce via the Haber-Bosch process, Brazilian soybean farmers coat their seeds with Bradyrhizobium bacteria. These beneficial microbes form symbiotic relationships within root nodules, efficiently converting atmospheric nitrogen into a plant-available form. This biological process directly supplies the crop's nitrogen needs, negating the requirement for synthetic inputs.",
+        "The economic and environmental benefits are substantial. The inoculation process costs a fraction of synthetic fertilizer application (R$8/hectare versus R$906/hectare for equivalent nitrogen). Across Brazil's 27.7 million hectares of soybeans, this translates to annual savings of approximately $10.3 billion in fertilizer imports. Furthermore, it significantly reduces greenhouse gas emissions associated with both the production and application of synthetic nitrogen fertilizers.",
+        "This widespread adoption makes Brazil's soybean industry, the world's largest, remarkably resilient to global petrochemical market volatility. During the 2022 fertilizer crisis, Brazilian farmers using this biological approach were largely insulated from price spikes and supply disruptions, underscoring the strategic advantage of this sustainable agricultural practice. The technology has been recognized by Nature as a prime example of sustainable intensification."
+      ],
+      "history": [
+        {
+          "level": 3,
+          "reached_on": "1886-09-20",
+          "event": "Hellriegel reported sand-culture experiments showing that legumes with nodules from unsterilized soil water fix atmospheric nitrogen through a microbe, and that sterilized water gave no nodules.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.lindahall.org/about/news/scientist-of-the-day/hermann-hellriegel/",
+            "title": "Hermann Hellriegel - Scientist of the Day"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "1950",
+          "event": "The Semia microbiology section of the Rio Grande do Sul state Agriculture Secretariat began selecting rhizobia strains and producing inoculants, mainly for soybean (first inoculant lot produced that year).",
+          "confidence": "low",
+          "source": {
+            "url": "https://estado.rs.gov.br/laboratorio-da-secretaria-da-agricultura-celebra-70-anos-de-pesquisa-com-inoculantes",
+            "title": "Laboratório da Secretaria da Agricultura celebra 70 anos de pesquisa com inoculantes"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "1954",
+          "event": "The Rio Grande do Sul state lab (IPAGRO/Semia) started inoculant production on demand from the soybean-oil extraction industry, especially SAMRIG, and made the first peat inoculant in Brazil.",
+          "confidence": "low",
+          "source": {
+            "url": "https://www.agrolink.com.br/biologicos/artigo/historia-da-pesquisa-por-traz-dos-inoculantes-para-soja_482298.html",
+            "title": "História da pesquisa por trás dos inoculantes para soja"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "1960",
+          "event": "The first soybean N-fixing bacteria products went on sale in Brazil in the 1960s as soybean production expanded (year approximate).",
+          "confidence": "medium",
+          "source": {
+            "url": "https://revistapesquisa.fapesp.br/en/early-inoculants/",
+            "title": "Early inoculants"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2019",
+          "event": "About 70 million soybean inoculant doses were used in Brazil in 2019, on over 90% of the planted soybean area, from several suppliers.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8578473",
+            "title": "Inoculant review for Brazil (PMC8578473)"
+          }
+        }
+      ]
+    },
     "tech:data-trusts-for-public-good-5b6d67a5-056a-4aa5-b120-196743502849": {
       "level": 5,
       "explainer": "data-trusts-for-public-good",
@@ -7862,175 +7906,23 @@
         }
       ]
     },
-    "tech:explainable-artificial-intelligence-xai-570a1087-5a63-4254-a54d-fb5be4f2ff8b": {
-      "level": 8,
-      "explainer": "explainable-artificial-intelligence-xai",
+    "tech:ai-bias-auditing-frameworks-2fe7bbb8-2891-424d-9a87-2ae0eafcd5dc": {
+      "level": 5,
+      "explainer": "ai-bias-auditing-frameworks",
       "explainer_text": {
-        "headline": "Explainable AI opens the black box, so people can understand why a model made a decision.",
-        "caption": "People can then check that the decision is fair and appropriate, and find problems to fix."
+        "headline": "A bias audit tests what a model decides and compares the outcomes group by group.",
+        "caption": "A government agency can see where a decision boundary disadvantages a protected group, then judge it in context."
       },
       "description": [
-        "Explainable Artificial Intelligence (XAI) encompasses techniques and methods that make AI system decisions, predictions, and behaviors understandable to humans. As AI systems become more complex and are deployed in critical applications, the ability to understand why an AI made a particular decision becomes essential for trust, debugging, compliance, and ethical oversight. XAI techniques include model interpretability methods that reveal how models work, post-hoc explanation systems that explain decisions after they're made, and inherently interpretable models designed to be understandable from the start.",
-        "The technology addresses the \"black box\" problem where complex AI systems make decisions that humans cannot understand or verify. This is particularly critical in regulated industries, high-stakes applications, and situations where decisions affect people's lives or rights. XAI enables stakeholders to understand AI reasoning, verify that decisions are fair and appropriate, debug problems, and build trust in AI systems. Applications include financial services where decisions must be explainable for regulatory compliance, healthcare where doctors need to understand AI recommendations, and legal systems where decisions must be justifiable.",
-        "At TRL 5, explainable AI techniques are available and being integrated into AI systems, though balancing explainability with performance remains a challenge. The technology faces obstacles including the trade-off between model complexity and explainability, ensuring explanations are accurate and not misleading, developing explanations that are useful to different audiences, and maintaining performance while adding explainability. However, as regulations require AI explainability and trust becomes essential for adoption, XAI becomes increasingly important."
-      ],
-      "history": [
-        {
-          "level": 3,
-          "reached_on": "1975-02",
-          "event": "Stanford's MYCIN team published a working explanation facility that justifies the program's therapy recommendations and lets users query its rules.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://aitopics.org/doc/classics:86450BD8",
-            "title": "Computer-based consultations in clinical therapeutics: Explanation and rule-acquisition capabilities of the MYCIN system"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2018-05",
-          "event": "DARPA XAI performers demonstrated initial implementations of their explainable learning systems and presented pilot study results from Phase 1.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.darpa.mil/research/programs/explainable-artificial-intelligence",
-            "title": "Explainable Artificial Intelligence (XAI)"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2018-10",
-          "event": "Prestige Financial Services, an auto lender, replaced legacy scoring with ZestFinance's fully explainable machine learning underwriting model and ran it in live lending.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.autoremarketing.com/?p=48167",
-            "title": "Prestige Financial Services deploys artificial intelligence for subprime underwriting"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2019-11-21",
-          "event": "Google Cloud made AI Explanations (feature attribution) available for models on AutoML Tables and Cloud AI Platform Predictions.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://cloud.google.com/blog/products/ai-machine-learning/google-cloud-ai-explanations-to-increase-fairness-responsibility-and-trust",
-            "title": "Increasing transparency with Google Cloud Explainable AI"
-          }
-        }
-      ]
-    },
-    "tech:content-provenance-watermarking-for-multimodal-media-9caad582-e528-438d-aecc-3eb3de32b64a": {
-      "level": 8,
-      "explainer": "content-provenance-watermarking-for-multimodal-media",
-      "explainer_text": {
-        "headline": "Each capture, edit and repackaging adds a signed record, so a file's origin can be checked.",
-        "caption": "Viewers can inspect that lineage and watermarks can help flag synthetic media, though stripped metadata or re-encoding can still break the chain."
-      },
-      "description": [
-        "Multimodal provenance stacks combine invisible watermarks, signed manifests (C2PA), and tamper-evident logs so every media asset carries a verifiable birth certificate. Cameras or render engines attach hashes plus sensor telemetry at capture; editing apps append entries describing color grading, caption edits, or AI upscaling; distribution platforms re-sign the manifest when packaging for broadcast or social. Viewers can click a badge to inspect the asset’s lineage, while automated filters down-rank media lacking provenance during breaking-news cycles.",
-        "Newsrooms, memory institutions, and AI labs are piloting joint pipelines: the BBC, Adobe, Microsoft, and Leica are embedding C2PA metadata directly into cameras; YouTube experiments with provenance badges for political content; and Hollywood unions want smart contracts that log how AI-generated shots enter a production. For generative models, watermarks baked into latent spaces allow detectors to flag synthetic assets even after compression, offering regulators a way to enforce disclosure rules.",
-        "The ecosystem sits at TRL 5: standards exist, but adoption and interoperability remain uneven. Some devices strip metadata, adversaries can crop or re-encode to break chains, and privacy advocates worry about geodata leaks. In response, the Coalition for Content Provenance and Authenticity, W3C, and ISO are finalizing manifest schemas, while watermark researchers pursue resilient frequency-domain methods. As elections and Hollywood labor agreements increasingly mandate provenance, expect these cryptographic supply chains to become default infrastructure for trustworthy storytelling."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1993",
-          "event": "Tirkel, Rankin, Van Schyndel, Osborne and others demonstrated embedding and extraction of a spread-spectrum digital watermark ('Electronic Water Mark', DICTA 93, Macquarie University).",
-          "confidence": "low",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Digital_watermarking",
-            "title": "Digital watermarking"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "1994-02",
-          "event": "Gary Friedman (NASA JPL) proposed a digital camera that signs each image with a private key so anyone can verify it was not altered.",
-          "confidence": "high",
-          "source": {
-            "url": "https://ntrs.nasa.gov/citations/19940027964",
-            "title": "The trustworthy digital camera: Restoring credibility to the photographic image"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2020-10-20",
-          "event": "Adobe and the CAI unveiled a preview of an attribution tool for Photoshop and Behance that adds tamper-evident creator and edit-history data, for select customers in pre-release.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://blog.adobe.com/en/publish/2020/10/20/content-authenticity-initiative-unveils-content-attribution-tool-within-photoshop-behance",
-            "title": "The Content Authenticity Initiative unveils content attribution tool within Photoshop and Behance"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2021-10-26",
-          "event": "Content Credentials released in beta to all Photoshop users, with Behance, Adobe Stock and the CAI Verify site supporting them.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://contentauthenticity.org/blog/a-new-chapter-for-content-authenticity-photoshop-at-adobe-max-2021",
-            "title": "A New Chapter for Content Authenticity: Photoshop at Adobe MAX 2021"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2023-10-26",
-          "event": "Leica launched the M11-P, the first camera with Content Credentials (C2PA) built in, on sale globally from the launch day.",
-          "confidence": "high",
-          "source": {
-            "url": "https://blog.adobe.com/en/publish/2023/10/26/leica-launches-world-first-camera-with-content-credentials-built-in",
-            "title": "Leica launches world's first camera with Content Credentials built in"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2023,
-          "statement": "Blockchain-based applications that track origins of digital content and permanently store original assets have been in use for years, and are now maturing.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Digital Content Provenance and Authentication",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-250"
-        },
-        {
-          "year": 2024,
-          "statement": "As more and more platforms adopt AI, it becomes increasingly important for users to be able to verify the origin and authenticity of digital content.",
-          "verdict": null,
-          "about": {
-            "title": "Digital Content Provenance and Authentication",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-125"
-        },
-        {
-          "year": 2025,
-          "statement": "The rise of artificial intelligence and sophisticated content manipulation tools has created new challenges for businesses in verifying the authenticity of digital media.",
-          "verdict": null,
-          "about": {
-            "title": "Digital Content Provenance and Authentication",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-146"
-        }
-      ]
-    },
-    "tech:algorithmic-auditing-ab6ea2ae-77b3-443c-aacf-50b0f33a2ace": {
-      "level": 8,
-      "explainer": "algorithmic-auditing",
-      "explainer_text": {
-        "headline": "An audit examines an AI system's data, logic and outcomes to test it for bias.",
-        "caption": "Potential issues, such as a gap between groups, can be identified before they cause damage."
-      },
-      "description": [
-        "Algorithmic auditing involves the systematic evaluation of automated systems, including AI models and decision-making processes, to assess their performance, fairness, bias, robustness, security, and compliance with regulations and ethical standards. Audits examine how algorithms function, the data they utilize, their decision-making logic, and the outcomes they produce. Techniques employed include code review, statistical analysis of inputs and outputs, bias and discrimination testing, red-teaming for vulnerabilities, and continuous monitoring of system behavior. Independent third-party audits are often conducted to ensure objectivity and foster trust.",
-        "This technology addresses growing concerns surrounding algorithmic decision-making as AI systems are increasingly deployed in critical applications that impact individuals' lives, rights, and opportunities. Auditing offers transparency, accountability, and assurance that systems operate as intended and do not cause harm. Regular audits can identify potential issues before they cause damage, ensure regulatory compliance, and build public trust in automated systems. Applications span hiring algorithms, credit scoring, criminal justice AI, and compliance with frameworks like GDPR.",
-        "At TRL 5, algorithmic auditing methodologies and tools are available, though standardization and widespread adoption are still developing. Challenges include auditing complex 'black-box' AI systems, defining appropriate standards and metrics, ensuring auditor access and expertise, and maintaining audit currency as systems evolve. However, as regulations mandate algorithmic accountability and trust becomes crucial for AI adoption, auditing's importance is growing."
+        "AI Bias Auditing Frameworks offer standardized methodologies and software tools to systematically inspect algorithmic decision-making systems for discriminatory patterns. These frameworks combine statistical testing, fairness metrics, and documentation protocols to evaluate AI systems for disparate outcomes across demographic groups. The technical approach involves analyzing training data, testing model outputs, and examining decision boundaries to identify potential disadvantages for protected groups. Frameworks often incorporate multiple definitions of fairness to suit different contexts.",
+        "The deployment of these auditing frameworks is driven by the risk of AI systems perpetuating or amplifying existing inequalities in public service delivery. Without oversight, AI systems can automate injustice at scale, affecting fundamental rights and access to essential services. These frameworks enable government agencies to fulfill anti-discrimination obligations, maintain public trust, and establish accountability mechanisms. They shift bias detection from an abstract principle to operational practice.",
+        "Several jurisdictions are mandating or piloting bias audits for government AI systems, particularly in high-stakes domains. Initial deployments highlight the value and complexity of these audits, often requiring contextual judgment beyond technical analysis. The field is evolving towards more comprehensive approaches integrating technical auditing with stakeholder engagement and ongoing monitoring. As regulatory frameworks mature, AI Bias Auditing Frameworks are becoming standard components of public sector technology governance."
       ],
       "history": [
         {
           "level": 1,
           "reached_on": "1996-07",
-          "event": "Friedman and Nissenbaum described bias in computer systems and argued that freedom from bias is a criterion to judge systems, the principle behind auditing algorithms for bias.",
+          "event": "Friedman and Nissenbaum defined bias in computer systems and set out a taxonomy of preexisting, technical and emergent bias, from 17 systems.",
           "confidence": "medium",
           "source": {
             "url": "https://acawiki.org/Bias_in_Computer_Systems",
@@ -8039,18 +7931,18 @@
         },
         {
           "level": 2,
-          "reached_on": "2008",
-          "event": "Citron's 'Technological Due Process' set out a framework to check automated government decision systems for errors in the rules coded into them: a structured quality-control model for their transparency, accountability and accuracy. The article ran no experiment.",
-          "confidence": "low",
+          "reached_on": "2011-04-20",
+          "event": "Dwork, Hardt, Pitassi, Reingold and Zemel posted 'Fairness Through Awareness', a framework to prevent group-based discrimination in classification.",
+          "confidence": "medium",
           "source": {
-            "url": "https://repository.library.washu.edu/law_lawreview/vol85/iss6/2/",
-            "title": "Technological Due Process, 85 Wash. U. L. Rev. 1249 (2008)"
+            "url": "https://arxiv.org/abs/1104.3913",
+            "title": "Fairness Through Awareness"
           }
         },
         {
           "level": 3,
           "reached_on": "2013-01-29",
-          "event": "Sweeney ran an external audit of Google AdSense ad delivery with 2,184 names and found statistically significant racial discrimination.",
+          "event": "Latanya Sweeney published a statistical audit of Google ad delivery across 2,184 names, finding race-linked differences.",
           "confidence": "medium",
           "source": {
             "url": "https://arxiv.org/abs/1301.6822",
@@ -8059,52 +7951,142 @@
         },
         {
           "level": 4,
-          "reached_on": "2014-08-27",
-          "event": "Datta, Tschantz and Datta built AdFisher, a lab-built tool that runs automated randomized controlled experiments on Google ads and tests for differences, for example by gender.",
-          "confidence": "high",
+          "reached_on": "2015-10-08",
+          "event": "Tramèr et al. posted FairTest, a tool to check data-driven applications for unfair treatment, and applied it to four applications.",
+          "confidence": "medium",
           "source": {
-            "url": "https://arxiv.org/html/1408.6491",
-            "title": "Automated Experiments on Ad Privacy Settings: A Tale of Opacity, Choice, and Discrimination"
+            "url": "https://arxiv.org/abs/1510.02377",
+            "title": "FairTest: Discovering Unwarranted Associations in Data-Driven Applications"
           }
         },
         {
           "level": 5,
           "reached_on": "2016-05-23",
-          "event": "ProPublica audited the COMPAS recidivism scores of Northpointe on more than 7,000 people arrested in Broward County, Florida, and found racial error-rate disparities.",
-          "confidence": "medium",
+          "event": "ProPublica audited the COMPAS risk score used in Broward County, Florida courts, using data on 7,000+ defendants, and found racial disparities in error rates.",
+          "confidence": "high",
           "source": {
             "url": "https://www.propublica.org/article/machine-bias-risk-assessments-in-criminal-sentencing",
             "title": "Machine Bias"
           }
-        },
-        {
-          "level": 6,
-          "reached_on": "2018-05",
-          "event": "At F8 2018, Facebook presented Fairness Flow, an internal tool that measures bias in its ML systems for or against groups of people. Facebook first used it on its own internal job board, then spread it to other teams.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.theringer.com/2018/5/3/17314522/facebook-f8-ethics-ai-scandal",
-            "title": "Facebook F8 ethics and AI (The Ringer, 2018-05-03)"
-          }
-        },
+        }
+      ]
+    },
+    "tech:digital-government-services-17955b34-b214-4381-8af5-76cdd3b8b72f": {
+      "level": 9,
+      "explainer": "digital-government-services",
+      "explainer_text": {
+        "headline": "One national digital ID signs a citizen in across government ministries.",
+        "caption": "In South Korea, more than 45 million citizens use it for online services, from tax filing to property transactions."
+      },
+      "description": [
+        "South Korea consistently leads the UN E-Government Development Index, making virtually all government services accessible through integrated online platforms like the Government24 portal. A national digital ID system, primarily mobile-certificate based, is utilized by over 45 million citizens, facilitating single-sign-on access across ministries for services ranging from tax filing to property transactions.",
+        "This digital advantage stems from early investment in e-government initiatives, high smartphone penetration, robust broadband infrastructure, and public acceptance of digital solutions. The country rapidly deployed digital systems for contact tracing and vaccination certification during the COVID-19 pandemic. The Korean model is now actively exported, with agencies like KISA and NIA advising governments globally and cooperation agreements signed with over 70 countries. The established digital infrastructure also supports the development of AI-driven public services, including automated eligibility checks and predictive maintenance.",
+        "While the G7 Compendium of Digital Government Services (2024) highlights global efforts, Korea's established infrastructure and widespread adoption place it at a TRL 9. Challenges remain in ensuring equitable access for all demographics, as noted in research on child-focused challenges in digital government transformation (2025)."
+      ],
+      "history": [
         {
           "level": 7,
-          "reached_on": "2018-05-09",
-          "event": "ORCAA, the firm of Cathy O'Neil, was reported to sell third-party algorithm audits. It had six clients when MIT Technology Review covered it.",
-          "confidence": "low",
+          "reached_on": "1999-04-15",
+          "event": "Seoul Metropolitan Government launched the OPEN system, which put each step of civil petition handling online for citizens to track in real time, starting with 26 procedures.",
+          "confidence": "high",
           "source": {
-            "url": "https://www.technologyreview.com/the-download/611113/a-new-company-audits-algorithms-to-see-how-biased-they-are/",
-            "title": "A new company audits algorithms to see how biased they are"
+            "url": "https://seoulsolution.kr/en/node/2370",
+            "title": "Seoul OPEN System (Seoul Solution)"
           }
         },
         {
           "level": 8,
-          "reached_on": "2024-11",
-          "event": "The first 19 very large online platforms and search engines published their first mandatory independent audit reports under the Digital Services Act, by several audit firms.",
+          "reached_on": "2002",
+          "event": "MOIS opened the G4C (Government for Citizens) portal, giving citizens internet-based civil services, after the 2001 e-Government Act.",
           "confidence": "medium",
           "source": {
-            "url": "https://dsa-observatory.eu/2025/06/11/shortcomings-of-the-first-dsa-audits-and-how-to-do-better/",
-            "title": "Shortcomings of the first DSA Audits and how to do better"
+            "url": "https://www.mois.go.kr/eng/sub/a03/digitalGovernmentHistory/screen.do",
+            "title": "Digital Government History"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2010",
+          "event": "Korea ranked first of 192 countries in the UN E-Government Development Index (and e-Participation Index), after 13th in 2003 and 5th in 2004, and stayed in the top three through 2022.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.koreatimes.co.kr/amp/economy/others/20100602/korea-sets-global-trend-on-e-government-service",
+            "title": "Korea sets global trend on e-Government service"
+          }
+        }
+      ]
+    },
+    "tech:single-dose-dengue-vaccine-butantan-dv-f305a934-146c-4103-bee1-6a5741889e3f": {
+      "level": 9,
+      "explainer": "single-dose-dengue-vaccine-butantan-dv",
+      "explainer_text": {
+        "headline": "One dose of weakened live virus prepares the body for dengue before it arrives.",
+        "caption": "Over a five-year trial, efficacy against symptomatic dengue was 65 percent, while protection against dengue types 3 and 4 could not be measured."
+      },
+      "description": [
+        "Butantan-DV is a live attenuated dengue vaccine that needs one dose. It grew out of research at the US National Institute of Allergy and Infectious Diseases, and Brazil's Instituto Butantan ran the clinical trial and makes the vaccine. Brazil's regulator approved it in late 2025 for people aged 12 to 59.",
+        "The phase 3 trial gave 16,235 people aged 2 to 59 the vaccine or a placebo. Over five years, efficacy against symptomatic dengue was 65 percent, and 80.5 percent against severe dengue or dengue with warning signs. It worked in people with and without an earlier infection, but better in those who had one (77 against 59 percent). The trial saw no cases of dengue types 3 and 4, so it could not measure protection against them.",
+        "Vaccination in the public health system began in February 2026 with primary care workers. Butantan planned 2.6 million doses for the first half of that year and about 100 million over three years. One dose matters most where a second visit is hard to arrange. The limit is supply."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1996-06",
+          "event": "NIAID (Men, Bray, Clark, Chanock, Lai) reported that deletions in the 3' noncoding region of dengue type 4 virus restrict growth and change viremia and immunogenicity in rhesus monkeys. This is the origin of the Δ30 attenuation that every Butantan-DV component carries.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC190271/",
+            "title": "Dengue type 4 virus mutants containing deletions in the 3' noncoding region of the RNA genome: analysis of growth restriction in cell culture and altered viremia pattern and immunogenicity in rhesus monkeys (J Virol 70(6):3930-3937)"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "2004-10-21",
+          "event": "NIAID inventors (Whitehead et al.) filed a patent for a tetravalent dengue vaccine in which all four serotypes carry the common Δ30 deletion, the design that became TV003/Butantan-DV. The first tetravalent experiment came in 2005-05.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://patents.google.com/patent/US7517531B2/en",
+            "title": "US7517531B2 - Dengue tetravalent vaccine containing a common 30 nucleotide deletion in the 3'-UTR of dengue types 1,2,3, and 4, or antigenic chimeric dengue viruses 1,2,3, and 4"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "2005-05",
+          "event": "NIAID reported live attenuated tetravalent dengue formulations (TV-1 to TV-3) that seroconverted rhesus monkeys to all four serotypes after one dose.",
+          "confidence": "low",
+          "source": {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1082773",
+            "title": "Recombinant, Live-Attenuated Tetravalent Dengue Virus Vaccine Formulations Induce a Balanced, Broad, and Protective Neutralizing Antibody Response against Each of the Four Serotypes in Rhesus Monkeys"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2010-08",
+          "event": "NIAID phase 1 randomized placebo-controlled trials of single-dose TV003 and TV005 in flavivirus-naive adults began enrolling in Baltimore and Burlington.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4612392",
+            "title": "Robust and Balanced Immune Responses to All 4 Dengue Virus Serotypes Following Administration of a Single Dose of a Live Attenuated Tetravalent Dengue Vaccine"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2016-02",
+          "event": "Instituto Butantan began the phase 3 efficacy trial of single-dose Butantan-DV in Brazil, enrolling 16,235 participants.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.cidrap.umn.edu/dengue/new-single-dose-dengue-vaccine-shows-80-protection",
+            "title": "New single-dose dengue vaccine shows 80% protection"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2025-11-26",
+          "event": "Anvisa approved Butantan-DV for ages 12 to 59, the first single-dose dengue vaccine approved.",
+          "confidence": "high",
+          "source": {
+            "url": "https://agenciabrasil.ebc.com.br/en/saude/noticia/2025-11/dengue-brazil-launches-its-first-single-dose-vaccine",
+            "title": "Dengue: Brazil launches its first single-dose vaccine"
           }
         }
       ]
